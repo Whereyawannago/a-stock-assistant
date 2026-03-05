@@ -1,0 +1,414 @@
+{
+  "strategy": "aggressive",
+  "start_date": "2026-02-22",
+  "end_date": "2026-03-03",
+  "hold_days": 3,
+  "statistics": {
+    "initial_capital": 1000000.0,
+    "final_value": 994299.0,
+    "total_return": -0.57,
+    "max_drawdown": 6.19,
+    "win_rate": 12.5,
+    "total_trades": 34,
+    "buy_count": 18,
+    "sell_count": 16,
+    "total_profit": -4154.83,
+    "final_positions": 0
+  },
+  "daily_values": [
+    {
+      "date": "2026-02-22",
+      "capital": 167690.0,
+      "stock_value": 832310.0,
+      "total_value": 1000000.0,
+      "position_count": 5
+    },
+    {
+      "date": "2026-02-23",
+      "capital": 167690.0,
+      "stock_value": 770395.0,
+      "total_value": 938085.0,
+      "position_count": 5
+    },
+    {
+      "date": "2026-02-24",
+      "capital": 167690.0,
+      "stock_value": 818483.0,
+      "total_value": 986173.0,
+      "position_count": 5
+    },
+    {
+      "date": "2026-02-25",
+      "capital": 993819.0,
+      "stock_value": 0,
+      "total_value": 993819.0,
+      "position_count": 0
+    },
+    {
+      "date": "2026-02-26",
+      "capital": 993819.0,
+      "stock_value": 0,
+      "total_value": 993819.0,
+      "position_count": 0
+    },
+    {
+      "date": "2026-02-27",
+      "capital": 993819.0,
+      "stock_value": 0,
+      "total_value": 993819.0,
+      "position_count": 0
+    },
+    {
+      "date": "2026-02-28",
+      "capital": 992889.0,
+      "stock_value": 0,
+      "total_value": 992889.0,
+      "position_count": 0
+    },
+    {
+      "date": "2026-03-01",
+      "capital": 992889.0,
+      "stock_value": 0,
+      "total_value": 992889.0,
+      "position_count": 0
+    },
+    {
+      "date": "2026-03-02",
+      "capital": 992889.0,
+      "stock_value": 0,
+      "total_value": 992889.0,
+      "position_count": 0
+    },
+    {
+      "date": "2026-03-03",
+      "capital": 994299.0,
+      "stock_value": 0,
+      "total_value": 994299.0,
+      "position_count": 0
+    }
+  ],
+  "trades": [
+    {
+      "type": "buy",
+      "code": "000001",
+      "name": "平安银行",
+      "price": 10.06,
+      "volume": 1000,
+      "cost": 10060.0,
+      "date": "2026-02-22"
+    },
+    {
+      "type": "buy",
+      "code": "002594",
+      "name": "比亚迪",
+      "price": 220.67,
+      "volume": 1000,
+      "cost": 220670.0,
+      "date": "2026-02-22"
+    },
+    {
+      "type": "buy",
+      "code": "600276",
+      "name": "恒瑞医药",
+      "price": 49.85,
+      "volume": 1000,
+      "cost": 49850.0,
+      "date": "2026-02-22"
+    },
+    {
+      "type": "buy",
+      "code": "600000",
+      "name": "浦发银行",
+      "price": 8.97,
+      "volume": 1000,
+      "cost": 8970.0,
+      "date": "2026-02-22"
+    },
+    {
+      "type": "buy",
+      "code": "600519",
+      "name": "贵州茅台",
+      "price": 1809.2,
+      "volume": 300,
+      "cost": 542760.0,
+      "date": "2026-02-22"
+    },
+    {
+      "type": "buy",
+      "code": "601318",
+      "name": "中国平安",
+      "price": 43.18,
+      "volume": 1000,
+      "cost": 43180.0,
+      "date": "2026-02-25"
+    },
+    {
+      "type": "buy",
+      "code": "002594",
+      "name": "比亚迪",
+      "price": 233.0,
+      "volume": 500,
+      "cost": 116500.0,
+      "date": "2026-02-25"
+    },
+    {
+      "type": "buy",
+      "code": "600000",
+      "name": "浦发银行",
+      "price": 8.99,
+      "volume": 800,
+      "cost": 7192.0,
+      "date": "2026-02-25"
+    },
+    {
+      "type": "sell",
+      "code": "000001",
+      "name": "平安银行",
+      "price": 10.06,
+      "volume": 1000,
+      "revenue": 10060.0,
+      "profit": 0.0,
+      "date": "2026-02-25"
+    },
+    {
+      "type": "sell",
+      "code": "002594",
+      "name": "比亚迪",
+      "price": 220.67,
+      "volume": 1500,
+      "revenue": 331005.0,
+      "profit": -4623.75,
+      "date": "2026-02-25"
+    },
+    {
+      "type": "sell",
+      "code": "600276",
+      "name": "恒瑞医药",
+      "price": 49.85,
+      "volume": 1000,
+      "revenue": 49850.0,
+      "profit": 0.0,
+      "date": "2026-02-25"
+    },
+    {
+      "type": "sell",
+      "code": "600000",
+      "name": "浦发银行",
+      "price": 8.97,
+      "volume": 1800,
+      "revenue": 16146.000000000002,
+      "profit": -11.076923076920139,
+      "date": "2026-02-25"
+    },
+    {
+      "type": "sell",
+      "code": "600519",
+      "name": "贵州茅台",
+      "price": 1809.2,
+      "volume": 300,
+      "revenue": 542760.0,
+      "profit": 0.0,
+      "date": "2026-02-25"
+    },
+    {
+      "type": "sell",
+      "code": "601318",
+      "name": "中国平安",
+      "price": 43.18,
+      "volume": 1000,
+      "revenue": 43180.0,
+      "profit": 0.0,
+      "date": "2026-02-25"
+    },
+    {
+      "type": "buy",
+      "code": "000002",
+      "name": "万科 A",
+      "price": 6.86,
+      "volume": 1000,
+      "cost": 6860.0,
+      "date": "2026-02-28"
+    },
+    {
+      "type": "buy",
+      "code": "000001",
+      "name": "平安银行",
+      "price": 11.5,
+      "volume": 1000,
+      "cost": 11500.0,
+      "date": "2026-02-28"
+    },
+    {
+      "type": "buy",
+      "code": "000858",
+      "name": "五 粮 液",
+      "price": 145.49,
+      "volume": 1000,
+      "cost": 145490.0,
+      "date": "2026-02-28"
+    },
+    {
+      "type": "buy",
+      "code": "600000",
+      "name": "浦发银行",
+      "price": 8.46,
+      "volume": 1000,
+      "cost": 8460.0,
+      "date": "2026-02-28"
+    },
+    {
+      "type": "buy",
+      "code": "002594",
+      "name": "比亚迪",
+      "price": 217.74,
+      "volume": 1000,
+      "cost": 217740.0,
+      "date": "2026-02-28"
+    },
+    {
+      "type": "sell",
+      "code": "000002",
+      "name": "万科 A",
+      "price": 6.86,
+      "volume": 1000,
+      "revenue": 6860.0,
+      "profit": 0.0,
+      "date": "2026-02-28"
+    },
+    {
+      "type": "sell",
+      "code": "000001",
+      "name": "平安银行",
+      "price": 10.06,
+      "volume": 1000,
+      "revenue": 10060.0,
+      "profit": -1440.0,
+      "date": "2026-02-28"
+    },
+    {
+      "type": "sell",
+      "code": "000858",
+      "name": "五 粮 液",
+      "price": 145.49,
+      "volume": 1000,
+      "revenue": 145490.0,
+      "profit": 0.0,
+      "date": "2026-02-28"
+    },
+    {
+      "type": "sell",
+      "code": "600000",
+      "name": "浦发银行",
+      "price": 8.97,
+      "volume": 1000,
+      "revenue": 8970.0,
+      "profit": 510.0,
+      "date": "2026-02-28"
+    },
+    {
+      "type": "sell",
+      "code": "002594",
+      "name": "比亚迪",
+      "price": 217.74,
+      "volume": 1000,
+      "revenue": 217740.0,
+      "profit": 0.0,
+      "date": "2026-02-28"
+    },
+    {
+      "type": "buy",
+      "code": "300750",
+      "name": "宁德时代",
+      "price": 205.89,
+      "volume": 1000,
+      "cost": 205890.0,
+      "date": "2026-03-03"
+    },
+    {
+      "type": "buy",
+      "code": "600276",
+      "name": "恒瑞医药",
+      "price": 50.09,
+      "volume": 1000,
+      "cost": 50090.0,
+      "date": "2026-03-03"
+    },
+    {
+      "type": "buy",
+      "code": "601318",
+      "name": "中国平安",
+      "price": 41.41,
+      "volume": 1000,
+      "cost": 41410.0,
+      "date": "2026-03-03"
+    },
+    {
+      "type": "buy",
+      "code": "000002",
+      "name": "万科 A",
+      "price": 6.98,
+      "volume": 1000,
+      "cost": 6980.0,
+      "date": "2026-03-03"
+    },
+    {
+      "type": "buy",
+      "code": "600519",
+      "name": "贵州茅台",
+      "price": 1840.87,
+      "volume": 300,
+      "cost": 552261.0,
+      "date": "2026-03-03"
+    },
+    {
+      "type": "sell",
+      "code": "300750",
+      "name": "宁德时代",
+      "price": 205.89,
+      "volume": 1000,
+      "revenue": 205890.0,
+      "profit": 0.0,
+      "date": "2026-03-03"
+    },
+    {
+      "type": "sell",
+      "code": "600276",
+      "name": "恒瑞医药",
+      "price": 49.85,
+      "volume": 1000,
+      "revenue": 49850.0,
+      "profit": -240.0,
+      "date": "2026-03-03"
+    },
+    {
+      "type": "sell",
+      "code": "601318",
+      "name": "中国平安",
+      "price": 43.18,
+      "volume": 1000,
+      "revenue": 43180.0,
+      "profit": 1770.0,
+      "date": "2026-03-03"
+    },
+    {
+      "type": "sell",
+      "code": "000002",
+      "name": "万科 A",
+      "price": 6.86,
+      "volume": 1000,
+      "revenue": 6860.0,
+      "profit": -120.0,
+      "date": "2026-03-03"
+    },
+    {
+      "type": "sell",
+      "code": "600519",
+      "name": "贵州茅台",
+      "price": 1840.87,
+      "volume": 300,
+      "revenue": 552261.0,
+      "profit": 0.0,
+      "date": "2026-03-03"
+    }
+  ]
+}

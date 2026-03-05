@@ -1,0 +1,9 @@
+{
+  "type": "java_study_reminder",
+  "created": "2026-03-04T21:30:02.001978",
+  "topic": "异常处理 (Exception Handling)",
+  "message": "📚 Java 学习提醒 - 2026-03-04 21:30\n\n💪 每天进步一点点，一年下来就是巨大的飞跃！\n\n🎯 今日学习主题：异常处理 (Exception Handling)\n\n📝 学习建议:\ntry-catch-finally、自定义异常\n\n⏰ 建议学习时长：30-60 分钟\n\n💡 小贴士:\n• 专注当下，不要贪多\n• 动手写代码，不要只看\n• 做好笔记，方便复习\n• 遇到问题先思考，再查资料\n\n加油！你正在成为更好的自己！💪\n",
+  "status": "sent",
+  "sent_at": "2026-03-04T13:57:00",
+  "target": "user:ou_efdd3e7debbcc2b63b75f24ca4902998"
+}

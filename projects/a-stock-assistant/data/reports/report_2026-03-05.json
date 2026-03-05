@@ -1,0 +1,226 @@
+{
+  "date": "2026-03-05",
+  "aggressive": {
+    "blocks": [
+      {
+        "code": "01801053",
+        "name": "贵金属",
+        "price": 37537.5,
+        "change_pct": 10.24,
+        "timestamp": "2026-03-03T00:26:24.500705",
+        "source": "cache",
+        "cached_date": "2026-03-05"
+      },
+      {
+        "code": "01801741",
+        "name": "航天装备Ⅱ",
+        "price": 40304.77,
+        "change_pct": 6.45,
+        "timestamp": "2026-03-03T00:26:24.500697",
+        "source": "cache",
+        "cached_date": "2026-03-05"
+      },
+      {
+        "code": "01801743",
+        "name": "地面兵装Ⅱ",
+        "price": 22862.37,
+        "change_pct": 6.02,
+        "timestamp": "2026-03-03T00:26:24.500738",
+        "source": "cache",
+        "cached_date": "2026-03-05"
+      },
+      {
+        "code": "01801095",
+        "name": "乘用车",
+        "price": 18036.59,
+        "change_pct": 3.78,
+        "timestamp": "2026-03-03T00:26:24.500762",
+        "source": "cache",
+        "cached_date": "2026-03-05"
+      },
+      {
+        "code": "01801054",
+        "name": "小金属",
+        "price": 47321.84,
+        "change_pct": 2.32,
+        "timestamp": "2026-03-03T00:26:24.500657",
+        "source": "cache",
+        "cached_date": "2026-03-05"
+      }
+    ],
+    "stocks": [
+      {
+        "code": "300750",
+        "name": "宁德时代",
+        "price": 185.0,
+        "change_pct": 7.57,
+        "volume": 300000,
+        "turnover": 555000000,
+        "timestamp": "2026-03-03T01:02:19.804152",
+        "block_name": "贵金属",
+        "block_change_pct": 10.24,
+        "source": "cache"
+      },
+      {
+        "code": "000858",
+        "name": "五 粮 液",
+        "price": 135.5,
+        "change_pct": 6.99,
+        "volume": 100000,
+        "turnover": 135500000,
+        "timestamp": "2026-03-03T01:02:19.804150",
+        "block_name": "贵金属",
+        "block_change_pct": 10.24,
+        "source": "cache"
+      },
+      {
+        "code": "601318",
+        "name": "中国平安",
+        "price": 42.5,
+        "change_pct": 5.82,
+        "volume": 700000,
+        "turnover": 297500000,
+        "timestamp": "2026-03-03T01:02:27.149480",
+        "block_name": "地面兵装Ⅱ",
+        "block_change_pct": 6.02,
+        "source": "cache"
+      },
+      {
+        "code": "000858",
+        "name": "五 粮 液",
+        "price": 135.5,
+        "change_pct": 4.84,
+        "volume": 100000,
+        "turnover": 135500000,
+        "timestamp": "2026-03-03T01:02:23.481252",
+        "block_name": "航天装备Ⅱ",
+        "block_change_pct": 6.45,
+        "source": "cache"
+      },
+      {
+        "code": "600519",
+        "name": "贵州茅台",
+        "price": 1680.0,
+        "change_pct": 4.61,
+        "volume": 50000,
+        "turnover": 840000000,
+        "timestamp": "2026-03-03T01:02:30.825543",
+        "block_name": "乘用车",
+        "block_change_pct": 3.78,
+        "source": "cache"
+      }
+    ]
+  },
+  "conservative": {
+    "blocks": [
+      {
+        "code": "01801733",
+        "name": "其他电源设备Ⅱ",
+        "price": 46331.38,
+        "change_pct": 1.48,
+        "timestamp": "2026-03-03T00:26:24.500680",
+        "source": "cache",
+        "cached_date": "2026-03-05"
+      },
+      {
+        "code": "01801742",
+        "name": "航空装备Ⅱ",
+        "price": 12603.71,
+        "change_pct": 1.44,
+        "timestamp": "2026-03-03T00:26:24.500814",
+        "source": "cache",
+        "cached_date": "2026-03-05"
+      },
+      {
+        "code": "01801712",
+        "name": "玻璃玻纤",
+        "price": 16368.23,
+        "change_pct": 0.65,
+        "timestamp": "2026-03-03T00:26:24.500777",
+        "source": "cache",
+        "cached_date": "2026-03-05"
+      },
+      {
+        "code": "01801083",
+        "name": "元件",
+        "price": 15502.55,
+        "change_pct": 0.3,
+        "timestamp": "2026-03-03T00:26:24.500792",
+        "source": "cache",
+        "cached_date": "2026-03-05"
+      },
+      {
+        "code": "01801074",
+        "name": "专用设备",
+        "price": 13529.39,
+        "change_pct": -0.09,
+        "timestamp": "2026-03-03T00:26:24.500807",
+        "source": "cache",
+        "cached_date": "2026-03-05"
+      }
+    ],
+    "stocks": [
+      {
+        "code": "600036",
+        "name": "招商银行",
+        "price": 35.2,
+        "change_pct": 4.17,
+        "volume": 800000,
+        "turnover": 281600000,
+        "timestamp": "2026-03-03T01:02:30.825532",
+        "block_name": "乘用车",
+        "block_change_pct": 3.78,
+        "source": "cache"
+      },
+      {
+        "code": "600036",
+        "name": "招商银行",
+        "price": 35.2,
+        "change_pct": 3.74,
+        "volume": 800000,
+        "turnover": 281600000,
+        "timestamp": "2026-03-03T01:02:34.512812",
+        "block_name": "小金属",
+        "block_change_pct": 2.32,
+        "source": "cache"
+      },
+      {
+        "code": "601318",
+        "name": "中国平安",
+        "price": 42.5,
+        "change_pct": 4.48,
+        "volume": 700000,
+        "turnover": 297500000,
+        "timestamp": "2026-03-03T01:02:23.481261",
+        "block_name": "航天装备Ⅱ",
+        "block_change_pct": 6.45,
+        "source": "cache"
+      },
+      {
+        "code": "600519",
+        "name": "贵州茅台",
+        "price": 1680.0,
+        "change_pct": 2.99,
+        "volume": 50000,
+        "turnover": 840000000,
+        "timestamp": "2026-03-03T01:02:23.481249",
+        "block_name": "航天装备Ⅱ",
+        "block_change_pct": 6.45,
+        "source": "cache"
+      },
+      {
+        "code": "600519",
+        "name": "贵州茅台",
+        "price": 1680.0,
+        "change_pct": 2.13,
+        "volume": 50000,
+        "turnover": 840000000,
+        "timestamp": "2026-03-03T01:02:27.149473",
+        "block_name": "地面兵装Ⅱ",
+        "block_change_pct": 6.02,
+        "source": "cache"
+      }
+    ]
+  },
+  "generated_at": "2026-03-05T19:20:32.081941"
+}

@@ -1,0 +1,124 @@
+{
+  "date": "2026-02-22",
+  "aggressive": {
+    "stocks": [
+      {
+        "code": "000001",
+        "name": "平安银行",
+        "price": 10.06,
+        "change_pct": -1.07,
+        "volume": 776433,
+        "turnover": 982214859,
+        "timestamp": "2026-02-22T09:30:00",
+        "block_name": "科技",
+        "block_change_pct": 0.87
+      },
+      {
+        "code": "002594",
+        "name": "比亚迪",
+        "price": 220.67,
+        "change_pct": 8.32,
+        "volume": 939490,
+        "turnover": 55707137,
+        "timestamp": "2026-02-22T09:30:00",
+        "block_name": "制造",
+        "block_change_pct": -0.36
+      },
+      {
+        "code": "600276",
+        "name": "恒瑞医药",
+        "price": 49.85,
+        "change_pct": 3.68,
+        "volume": 498053,
+        "turnover": 535513738,
+        "timestamp": "2026-02-22T09:30:00",
+        "block_name": "科技",
+        "block_change_pct": -1.75
+      },
+      {
+        "code": "600000",
+        "name": "浦发银行",
+        "price": 8.97,
+        "change_pct": -2.31,
+        "volume": 352095,
+        "turnover": 129834496,
+        "timestamp": "2026-02-22T09:30:00",
+        "block_name": "科技",
+        "block_change_pct": 6.98
+      },
+      {
+        "code": "600519",
+        "name": "贵州茅台",
+        "price": 1809.2,
+        "change_pct": -1.35,
+        "volume": 102014,
+        "turnover": 240493448,
+        "timestamp": "2026-02-22T09:30:00",
+        "block_name": "制造",
+        "block_change_pct": 0.64
+      }
+    ],
+    "blocks": []
+  },
+  "conservative": {
+    "stocks": [
+      {
+        "code": "600036",
+        "name": "招商银行",
+        "price": 37.12,
+        "change_pct": 5.4,
+        "volume": 495103,
+        "turnover": 78402116,
+        "timestamp": "2026-02-22T09:30:00",
+        "block_name": "地产",
+        "block_change_pct": 1.59
+      },
+      {
+        "code": "000858",
+        "name": "五 粮 液",
+        "price": 125.8,
+        "change_pct": 1.87,
+        "volume": 228229,
+        "turnover": 296399198,
+        "timestamp": "2026-02-22T09:30:00",
+        "block_name": "公用",
+        "block_change_pct": 2.35
+      },
+      {
+        "code": "000002",
+        "name": "万科 A",
+        "price": 7.45,
+        "change_pct": 5.9,
+        "volume": 776574,
+        "turnover": 512645700,
+        "timestamp": "2026-02-22T09:30:00",
+        "block_name": "地产",
+        "block_change_pct": 0.35
+      },
+      {
+        "code": "300750",
+        "name": "宁德时代",
+        "price": 191.45,
+        "change_pct": -0.19,
+        "volume": 557626,
+        "turnover": 367813942,
+        "timestamp": "2026-02-22T09:30:00",
+        "block_name": "公用",
+        "block_change_pct": 0.98
+      },
+      {
+        "code": "601318",
+        "name": "中国平安",
+        "price": 44.51,
+        "change_pct": -0.98,
+        "volume": 675904,
+        "turnover": 488580855,
+        "timestamp": "2026-02-22T09:30:00",
+        "block_name": "保险",
+        "block_change_pct": 3.86
+      }
+    ],
+    "blocks": []
+  },
+  "generated_at": "2026-02-22T09:00:00"
+}

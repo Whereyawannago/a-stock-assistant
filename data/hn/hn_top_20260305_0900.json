@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47247645,
+    "title": "MacBook Neo",
+    "url": "https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/",
+    "score": 1496,
+    "by": "dm",
+    "descendants": 1836
+  },
+  {
+    "id": 47253177,
+    "title": "Building a new Flash",
+    "url": "https://bill.newgrounds.com/news/post/1607118",
+    "score": 263,
+    "by": "TechPlasma",
+    "descendants": 63
+  },
+  {
+    "id": 47249343,
+    "title": "Something is afoot in the land of Qwen",
+    "url": "https://simonwillison.net/2026/Mar/4/qwen/",
+    "score": 496,
+    "by": "simonw",
+    "descendants": 236
+  },
+  {
+    "id": 47249744,
+    "title": "Humans 40k yrs ago developed a system of conventional signs",
+    "url": "https://www.pnas.org/doi/10.1073/pnas.2520385123",
+    "score": 54,
+    "by": "bikenaga",
+    "descendants": 19
+  },
+  {
+    "id": 47255662,
+    "title": "Anthropic CEO calls OpenAI's messaging around military deal 'straight up lies'",
+    "url": "https://techcrunch.com/2026/03/04/anthropic-ceo-dario-amodei-calls-openais-messaging-around-military-deal-straight-up-lies-report-says/",
+    "score": 67,
+    "by": "SilverElfin",
+    "descendants": 16
+  },
+  {
+    "id": 47251259,
+    "title": "NanoGPT Slowrun: Language Modeling with Limited Data, Infinite Compute",
+    "url": "https://qlabs.sh/slowrun",
+    "score": 113,
+    "by": "sdpmas",
+    "descendants": 24
+  },
+  {
+    "id": 47245491,
+    "title": "Moss is a pixel canvas where every brush is a tiny program",
+    "url": "https://www.moss.town/",
+    "score": 167,
+    "by": "smusamashah",
+    "descendants": 20
+  },
+  {
+    "id": 47253221,
+    "title": "The View from RSS",
+    "url": "https://www.carolinecrampton.com/the-view-from-rss/",
+    "score": 65,
+    "by": "Curiositry",
+    "descendants": 18
+  },
+  {
+    "id": 47252049,
+    "title": "An interactive map of Flock Cams",
+    "url": "https://deflock.org/map#map=5/37.125286/-96.284180",
+    "score": 492,
+    "by": "anjel",
+    "descendants": 187
+  },
+  {
+    "id": 47248319,
+    "title": "“It turns out” (2010)",
+    "url": "https://jsomers.net/blog/it-turns-out",
+    "score": 232,
+    "by": "Munksgaard",
+    "descendants": 75
+  }
+]

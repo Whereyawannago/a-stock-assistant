@@ -1,0 +1,22 @@
+{
+  "上证指数": {
+    "code": "sh000001",
+    "current": 4163.01,
+    "change_pct": 0.0
+  },
+  "深证成指": {
+    "code": "sz399001",
+    "current": 14386.05,
+    "change_pct": -0.75
+  },
+  "创业板指": {
+    "code": "sz399006",
+    "current": 3284.44,
+    "change_pct": -0.78
+  },
+  "沪深 300": {
+    "code": "sh000300",
+    "current": 4706.1,
+    "change_pct": -0.1
+  }
+}

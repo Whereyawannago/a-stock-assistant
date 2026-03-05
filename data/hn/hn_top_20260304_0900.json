@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47239943,
+    "title": "Don't Make Me Talk to Your Chatbot",
+    "url": "https://raymyers.org/post/dont-make-me-talk-to-your-chatbot/",
+    "score": 191,
+    "by": "pkilgore",
+    "descendants": 130
+  },
+  {
+    "id": 47232453,
+    "title": "MacBook Pro with new M5 Pro and M5 Max",
+    "url": "https://www.apple.com/newsroom/2026/03/apple-introduces-macbook-pro-with-all-new-m5-pro-and-m5-max/",
+    "score": 636,
+    "by": "scrlk",
+    "descendants": 625
+  },
+  {
+    "id": 47240441,
+    "title": "Talos: Hardware accelerator for deep convolutional neural networks",
+    "url": "https://talos.wtf/",
+    "score": 38,
+    "by": "llamatheollama",
+    "descendants": 12
+  },
+  {
+    "id": 47236169,
+    "title": "GPT‑5.3 Instant",
+    "url": "https://openai.com/index/gpt-5-3-instant/",
+    "score": 279,
+    "by": "meetpateltech",
+    "descendants": 199
+  },
+  {
+    "id": 47236958,
+    "title": "Intel's make-or-break 18A process node debuts for data center with 288-core Xeon",
+    "url": "https://www.tomshardware.com/pc-components/cpus/intels-make-or-break-18a-process-node-debuts-for-data-center-with-288-core-xeon-6-cpu-multi-chip-monster-sports-12-channels-of-ddr5-8000-foveros-direct-3d-packaging-tech",
+    "score": 233,
+    "by": "vanburen",
+    "descendants": 187
+  },
+  {
+    "id": 47239042,
+    "title": "Voxile: A ray-traced game made in its own engine and programming language",
+    "url": "https://elbowgreasegames.substack.com/p/voxray-games-pushes-major-update",
+    "score": 85,
+    "by": "spacemarine1",
+    "descendants": 13
+  },
+  {
+    "id": 47204027,
+    "title": "Textadept",
+    "url": "https://orbitalquark.github.io/textadept/",
+    "score": 56,
+    "by": "giancarlostoro",
+    "descendants": 9
+  },
+  {
+    "id": 47230710,
+    "title": "Claude's Cycles [pdf]",
+    "url": "https://www-cs-faculty.stanford.edu/~knuth/papers/claude-cycles.pdf",
+    "score": 435,
+    "by": "fs123",
+    "descendants": 201
+  },
+  {
+    "id": 47240212,
+    "title": "Helsinki just went a full year without a single traffic death",
+    "url": "https://www.politico.eu/article/helsinki-no-traffic-death-roads-eu-accident-finland-driving-transport/",
+    "score": 116,
+    "by": "mooreds",
+    "descendants": 59
+  },
+  {
+    "id": 47240694,
+    "title": "Lenovo's New ThinkPads Score 10/10 for Repairability",
+    "url": "https://www.ifixit.com/News/115827/new-thinkpads-score-perfect-10-repairability",
+    "score": 79,
+    "by": "wrxd",
+    "descendants": 15
+  }
+]

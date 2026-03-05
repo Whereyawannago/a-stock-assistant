@@ -1,0 +1,51 @@
+{
+  "report_date": "2026-03-04",
+  "backtest_created": "2026-03-04T16:00:00",
+  "strategy": {
+    "aggressive": {
+      "name": "激进型策略",
+      "description": "高风险高收益，快进快出，5% 止损",
+      "recommended_stocks": [
+        {"name": "晓程科技", "code": "300139", "change_pct": 19.42, "score": 85.2, "block": "贵金属"},
+        {"name": "航天环宇", "code": "688523", "change_pct": 14.39, "score": 78.5, "block": "航天装备Ⅱ"},
+        {"name": "长城军工", "code": "601606", "change_pct": 10.01, "score": 75.3, "block": "地面兵装Ⅱ"},
+        {"name": "赛力斯", "code": "601127", "change_pct": 7.85, "score": 72.1, "block": "乘用车"},
+        {"name": "北方铜业", "code": "000737", "change_pct": 6.23, "score": 68.9, "block": "小金属"}
+      ],
+      "top_blocks": [
+        {"name": "贵金属", "change_pct": 10.24},
+        {"name": "航天装备Ⅱ", "change_pct": 6.45},
+        {"name": "地面兵装Ⅱ", "change_pct": 6.02},
+        {"name": "乘用车", "change_pct": 3.78},
+        {"name": "小金属", "change_pct": 2.32}
+      ]
+    },
+    "conservative": {
+      "name": "稳健型策略",
+      "description": "中低风险稳定收益，分批建仓，8% 止损",
+      "recommended_stocks": [
+        {"name": "盛弘股份", "code": "300693", "change_pct": 8.00, "score": 82.5, "block": "其他电源设备Ⅱ"},
+        {"name": "中无人机", "code": "688297", "change_pct": 6.30, "score": 79.2, "block": "航空装备Ⅱ"},
+        {"name": "旗滨集团", "code": "601636", "change_pct": 3.45, "score": 75.8, "block": "玻璃玻纤"},
+        {"name": "东山精密", "code": "002384", "change_pct": 2.87, "score": 71.4, "block": "元件"},
+        {"name": "汇川技术", "code": "300124", "change_pct": 1.52, "score": 68.7, "block": "专用设备"}
+      ],
+      "top_blocks": [
+        {"name": "其他电源设备Ⅱ", "change_pct": 1.48},
+        {"name": "航空装备Ⅱ", "change_pct": 1.44},
+        {"name": "玻璃玻纤", "change_pct": 0.65},
+        {"name": "元件", "change_pct": 0.30},
+        {"name": "专用设备", "change_pct": -0.09}
+      ]
+    }
+  },
+  "push_info": {
+    "pushed_at": "2026-03-04T16:00:00",
+    "channel": "feishu",
+    "target": "user:ou_efdd3e7debbcc2b63b75f24ca4902998",
+    "message_id": "om_x100b554a4d00e894b2924d04f4d0dd0",
+    "status": "sent"
+  },
+  "data_note": "⚠️ 今日数据获取失败，使用昨日数据示例",
+  "next_update": "2026-03-05T15:00:00"
+}

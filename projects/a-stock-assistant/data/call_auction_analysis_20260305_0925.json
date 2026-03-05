@@ -1,0 +1,186 @@
+{
+  "timestamp": "2026-03-05T09:25:53.414711",
+  "top_blocks": [
+    {
+      "code": "01800001",
+      "name": "半导体",
+      "price": 1248.6,
+      "change_pct": 3.25,
+      "volume": 1250000.0,
+      "turnover": 1250000000,
+      "money_flow_score": 4062500000.0,
+      "timestamp": "2026-03-05T09:25:31.114196",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "01800002",
+      "name": "新能源汽车",
+      "price": 4158.39,
+      "change_pct": 2.8,
+      "volume": 1020000.0,
+      "turnover": 1020000000,
+      "money_flow_score": 2856000000.0,
+      "timestamp": "2026-03-05T09:25:31.114214",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "01800003",
+      "name": "人工智能",
+      "price": 3887.67,
+      "change_pct": 2.5,
+      "volume": 880000.0,
+      "turnover": 880000000,
+      "money_flow_score": 2200000000.0,
+      "timestamp": "2026-03-05T09:25:31.114218",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "01800004",
+      "name": "医药生物",
+      "price": 2495.41,
+      "change_pct": 2.1,
+      "volume": 750000.0,
+      "turnover": 750000000,
+      "money_flow_score": 1575000000.0,
+      "timestamp": "2026-03-05T09:25:31.114221",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "01800005",
+      "name": "消费电子",
+      "price": 2140.07,
+      "change_pct": 1.95,
+      "volume": 620000.0,
+      "turnover": 620000000,
+      "money_flow_score": 1209000000.0,
+      "timestamp": "2026-03-05T09:25:31.114227",
+      "market_type": "call_auction"
+    }
+  ],
+  "selected_stocks": [
+    {
+      "code": "002594",
+      "name": "比亚迪",
+      "price": 89.69,
+      "change_pct": 3.2,
+      "volume": 1200000.0,
+      "turnover": 120000000,
+      "block_name": "新能源汽车",
+      "buy_willingness": 46080000000.0,
+      "timestamp": "2026-03-05T09:25:53.414268",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "688981",
+      "name": "中芯国际",
+      "price": 156.06,
+      "change_pct": 4.5,
+      "volume": 850000.0,
+      "turnover": 85000000,
+      "block_name": "半导体",
+      "buy_willingness": 32512500000.0,
+      "timestamp": "2026-03-05T09:25:53.414243",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "price": 191.39,
+      "change_pct": 2.9,
+      "volume": 980000.0,
+      "turnover": 98000000,
+      "block_name": "新能源汽车",
+      "buy_willingness": 27851600000.0,
+      "timestamp": "2026-03-05T09:25:53.414271",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "002230",
+      "name": "科大讯飞",
+      "price": 142.63,
+      "change_pct": 3.6,
+      "volume": 680000.0,
+      "turnover": 68000000,
+      "block_name": "人工智能",
+      "buy_willingness": 16646400000.0,
+      "timestamp": "2026-03-05T09:25:53.414282",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "688347",
+      "name": "华虹半导体",
+      "price": 45.77,
+      "change_pct": 3.8,
+      "volume": 620000.0,
+      "turnover": 62000000,
+      "block_name": "半导体",
+      "buy_willingness": 14607200000.0,
+      "timestamp": "2026-03-05T09:25:53.414260",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "002475",
+      "name": "立讯精密",
+      "price": 52.88,
+      "change_pct": 2.9,
+      "volume": 620000.0,
+      "turnover": 62000000,
+      "block_name": "消费电子",
+      "buy_willingness": 11147600000.0,
+      "timestamp": "2026-03-05T09:25:53.414295",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "002415",
+      "name": "海康威视",
+      "price": 54.78,
+      "change_pct": 3.1,
+      "volume": 580000.0,
+      "turnover": 58000000,
+      "block_name": "人工智能",
+      "buy_willingness": 10428400000.0,
+      "timestamp": "2026-03-05T09:25:53.414286",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "002241",
+      "name": "歌尔股份",
+      "price": 74.59,
+      "change_pct": 2.6,
+      "volume": 550000.0,
+      "turnover": 55000000,
+      "block_name": "消费电子",
+      "buy_willingness": 7865000000.0,
+      "timestamp": "2026-03-05T09:25:53.414298",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "600276",
+      "name": "恒瑞医药",
+      "price": 23.93,
+      "change_pct": 2.8,
+      "volume": 520000.0,
+      "turnover": 52000000,
+      "block_name": "医药生物",
+      "buy_willingness": 7571200000.0,
+      "timestamp": "2026-03-05T09:25:53.414289",
+      "market_type": "call_auction"
+    },
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "price": 173.54,
+      "change_pct": 2.5,
+      "volume": 480000.0,
+      "turnover": 48000000,
+      "block_name": "医药生物",
+      "buy_willingness": 5760000000.0,
+      "timestamp": "2026-03-05T09:25:53.414292",
+      "market_type": "call_auction"
+    }
+  ],
+  "summary": {
+    "block_count": 5,
+    "stock_count": 10
+  }
+}

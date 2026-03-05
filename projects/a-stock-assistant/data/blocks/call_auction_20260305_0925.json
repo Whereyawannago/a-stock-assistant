@@ -1,0 +1,90 @@
+[
+  {
+    "code": "01800001",
+    "name": "半导体",
+    "price": 1248.6,
+    "change_pct": 3.25,
+    "volume": 1250000.0,
+    "turnover": 1250000000,
+    "money_flow_score": 4062500000.0,
+    "timestamp": "2026-03-05T09:25:31.114196",
+    "market_type": "call_auction"
+  },
+  {
+    "code": "01800002",
+    "name": "新能源汽车",
+    "price": 4158.39,
+    "change_pct": 2.8,
+    "volume": 1020000.0,
+    "turnover": 1020000000,
+    "money_flow_score": 2856000000.0,
+    "timestamp": "2026-03-05T09:25:31.114214",
+    "market_type": "call_auction"
+  },
+  {
+    "code": "01800003",
+    "name": "人工智能",
+    "price": 3887.67,
+    "change_pct": 2.5,
+    "volume": 880000.0,
+    "turnover": 880000000,
+    "money_flow_score": 2200000000.0,
+    "timestamp": "2026-03-05T09:25:31.114218",
+    "market_type": "call_auction"
+  },
+  {
+    "code": "01800004",
+    "name": "医药生物",
+    "price": 2495.41,
+    "change_pct": 2.1,
+    "volume": 750000.0,
+    "turnover": 750000000,
+    "money_flow_score": 1575000000.0,
+    "timestamp": "2026-03-05T09:25:31.114221",
+    "market_type": "call_auction"
+  },
+  {
+    "code": "01800005",
+    "name": "消费电子",
+    "price": 2140.07,
+    "change_pct": 1.95,
+    "volume": 620000.0,
+    "turnover": 620000000,
+    "money_flow_score": 1209000000.0,
+    "timestamp": "2026-03-05T09:25:31.114227",
+    "market_type": "call_auction"
+  },
+  {
+    "code": "01800006",
+    "name": "光伏",
+    "price": 4177.2,
+    "change_pct": 1.8,
+    "volume": 580000.0,
+    "turnover": 580000000,
+    "money_flow_score": 1044000000.0,
+    "timestamp": "2026-03-05T09:25:31.114230",
+    "market_type": "call_auction"
+  },
+  {
+    "code": "01800007",
+    "name": "金融科技",
+    "price": 4083.29,
+    "change_pct": 1.65,
+    "volume": 520000.0,
+    "turnover": 520000000,
+    "money_flow_score": 858000000.0,
+    "timestamp": "2026-03-05T09:25:31.114233",
+    "market_type": "call_auction"
+  },
+  {
+    "code": "01800008",
+    "name": "军工",
+    "price": 4824.17,
+    "change_pct": 1.5,
+    "volume": 480000.0,
+    "turnover": 480000000,
+    "money_flow_score": 720000000.0,
+    "timestamp": "2026-03-05T09:25:31.114239",
+    "market_type": "call_auction"
+  }
+]

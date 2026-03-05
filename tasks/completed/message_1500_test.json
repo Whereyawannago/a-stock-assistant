@@ -1,0 +1,11 @@
+{
+  "type": "scheduled_message",
+  "scheduled_time": "2026-03-04 15:00:00",
+  "message": "🔔 消息推送测试 1500\n\n这是一条下午 3 点的定时消息推送测试。\n如果你收到这条消息，说明定时提醒功能正常工作！\n\n⏰ 设置时间：2026-03-04 14:45\n📤 发送时间：2026-03-04 15:00\n✅ 状态：待发送",
+  "status": "sent",
+  "created_at": "2026-03-04T14:45:00+08:00",
+  "target_channel": "feishu",
+  "target_user": "ou_efdd3e7debbcc2b63b75f24ca4902998",
+  "task_id": "msg_1500_test",
+  "sent_at": "2026-03-04T15:06:40.835535"
+}
