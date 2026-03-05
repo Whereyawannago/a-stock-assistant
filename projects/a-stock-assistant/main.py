@@ -13,8 +13,8 @@ from datetime import datetime
 # 添加项目路径
 sys.path.insert(0, str(Path(__file__).parent))
 
-# 使用多数据源版本（带自动降级）
-from scripts.fetch_blocks_v2 import fetch_industry_blocks, save_blocks
+# 使用腾讯财经修复版本 v3
+from scripts.fetch_blocks_v3 import fetch_industry_blocks, save_blocks
 from scripts.fetch_stocks_v2 import fetch_stocks_in_blocks
 from scripts.analyze import analyze_blocks, select_stocks
 from scripts.report import generate_report, send_feishu_push

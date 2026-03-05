@@ -1,182 +1,142 @@
 [
   {
-    "code": "01801053",
-    "name": "贵金属",
-    "price": 37537.5,
-    "change_pct": 10.24,
-    "timestamp": "2026-03-03T00:26:24.500705",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801741",
-    "name": "航天装备Ⅱ",
-    "price": 40304.77,
-    "change_pct": 6.45,
-    "timestamp": "2026-03-03T00:26:24.500697",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801743",
-    "name": "地面兵装Ⅱ",
-    "price": 22862.37,
-    "change_pct": 6.02,
-    "timestamp": "2026-03-03T00:26:24.500738",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801095",
-    "name": "乘用车",
-    "price": 18036.59,
-    "change_pct": 3.78,
-    "timestamp": "2026-03-03T00:26:24.500762",
-    "source": "cache",
-    "cached_date": "2026-03-05"
+    "code": "01801733",
+    "name": "其他电源设备Ⅱ",
+    "price": 46820.27,
+    "change_pct": 4.29,
+    "timestamp": "2026-03-05T23:47:55.731766"
   },
   {
     "code": "01801054",
     "name": "小金属",
-    "price": 47321.84,
-    "change_pct": 2.32,
-    "timestamp": "2026-03-03T00:26:24.500657",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801733",
-    "name": "其他电源设备Ⅱ",
-    "price": 46331.38,
-    "change_pct": 1.48,
-    "timestamp": "2026-03-03T00:26:24.500680",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801742",
-    "name": "航空装备Ⅱ",
-    "price": 12603.71,
-    "change_pct": 1.44,
-    "timestamp": "2026-03-03T00:26:24.500814",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801712",
-    "name": "玻璃玻纤",
-    "price": 16368.23,
-    "change_pct": 0.65,
-    "timestamp": "2026-03-03T00:26:24.500777",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801083",
-    "name": "元件",
-    "price": 15502.55,
-    "change_pct": 0.3,
-    "timestamp": "2026-03-03T00:26:24.500792",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801074",
-    "name": "专用设备",
-    "price": 13529.39,
-    "change_pct": -0.09,
-    "timestamp": "2026-03-03T00:26:24.500807",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801078",
-    "name": "自动化设备",
-    "price": 19504.78,
-    "change_pct": -0.62,
-    "timestamp": "2026-03-03T00:26:24.500746",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801077",
-    "name": "工程机械",
-    "price": 26767.86,
-    "change_pct": -0.94,
-    "timestamp": "2026-03-03T00:26:24.500714",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801124",
-    "name": "食品加工",
-    "price": 14446.05,
-    "change_pct": -0.97,
-    "timestamp": "2026-03-03T00:26:24.500799",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801056",
-    "name": "能源金属",
-    "price": 23941.72,
-    "change_pct": -1.11,
-    "timestamp": "2026-03-03T00:26:24.500722",
-    "source": "cache",
-    "cached_date": "2026-03-05"
-  },
-  {
-    "code": "01801737",
-    "name": "电池",
-    "price": 23228.8,
-    "change_pct": -1.22,
-    "timestamp": "2026-03-03T00:26:24.500730",
-    "source": "cache",
-    "cached_date": "2026-03-05"
+    "price": 43388.72,
+    "change_pct": -2.33,
+    "timestamp": "2026-03-05T23:47:55.731800"
   },
   {
     "code": "01801125",
     "name": "白酒Ⅱ",
-    "price": 43213.39,
-    "change_pct": -1.36,
-    "timestamp": "2026-03-03T00:26:24.500690",
-    "source": "cache",
-    "cached_date": "2026-03-05"
+    "price": 42031.03,
+    "change_pct": 0.02,
+    "timestamp": "2026-03-05T23:47:55.731817"
+  },
+  {
+    "code": "01801741",
+    "name": "航天装备Ⅱ",
+    "price": 38323.9,
+    "change_pct": 1.95,
+    "timestamp": "2026-03-05T23:47:55.731829"
+  },
+  {
+    "code": "01801053",
+    "name": "贵金属",
+    "price": 33977.33,
+    "change_pct": -2.44,
+    "timestamp": "2026-03-05T23:47:55.731838"
+  },
+  {
+    "code": "01801077",
+    "name": "工程机械",
+    "price": 25871.09,
+    "change_pct": 1.11,
+    "timestamp": "2026-03-05T23:47:55.731847"
+  },
+  {
+    "code": "01801737",
+    "name": "电池",
+    "price": 23105.38,
+    "change_pct": 1.97,
+    "timestamp": "2026-03-05T23:47:55.731855"
+  },
+  {
+    "code": "01801056",
+    "name": "能源金属",
+    "price": 22367.04,
+    "change_pct": 0.72,
+    "timestamp": "2026-03-05T23:47:55.731863"
+  },
+  {
+    "code": "01801743",
+    "name": "地面兵装Ⅱ",
+    "price": 22023.55,
+    "change_pct": -1.12,
+    "timestamp": "2026-03-05T23:47:55.731872"
+  },
+  {
+    "code": "01801078",
+    "name": "自动化设备",
+    "price": 19200.51,
+    "change_pct": 2.21,
+    "timestamp": "2026-03-05T23:47:55.731881"
   },
   {
     "code": "01801111",
     "name": "白色家电",
-    "price": 18450.38,
-    "change_pct": -1.37,
-    "timestamp": "2026-03-03T00:26:24.500754",
-    "source": "cache",
-    "cached_date": "2026-03-05"
+    "price": 18178.48,
+    "change_pct": 0.28,
+    "timestamp": "2026-03-05T23:47:55.731901"
   },
   {
-    "code": "01801151",
-    "name": "化学制药",
-    "price": 12215.84,
-    "change_pct": -2.52,
-    "timestamp": "2026-03-03T00:26:24.500822",
-    "source": "cache",
-    "cached_date": "2026-03-05"
+    "code": "01801095",
+    "name": "乘用车",
+    "price": 17607.68,
+    "change_pct": -0.54,
+    "timestamp": "2026-03-05T23:47:55.731909"
   },
   {
     "code": "01801082",
     "name": "其他电子Ⅱ",
-    "price": 17208.02,
-    "change_pct": -2.68,
-    "timestamp": "2026-03-03T00:26:24.500770",
-    "source": "cache",
-    "cached_date": "2026-03-05"
+    "price": 16553.31,
+    "change_pct": 1.65,
+    "timestamp": "2026-03-05T23:47:55.731918"
   },
   {
     "code": "01801731",
     "name": "电机Ⅱ",
-    "price": 16250.75,
-    "change_pct": -3.13,
-    "timestamp": "2026-03-03T00:26:24.500785",
-    "source": "cache",
-    "cached_date": "2026-03-05"
+    "price": 15693.42,
+    "change_pct": 1.43,
+    "timestamp": "2026-03-05T23:47:55.731926"
+  },
+  {
+    "code": "01801712",
+    "name": "玻璃玻纤",
+    "price": 15485.01,
+    "change_pct": 1.46,
+    "timestamp": "2026-03-05T23:47:55.731934"
+  },
+  {
+    "code": "01801083",
+    "name": "元件",
+    "price": 14776.74,
+    "change_pct": 0.23,
+    "timestamp": "2026-03-05T23:47:55.731943"
+  },
+  {
+    "code": "01801124",
+    "name": "食品加工",
+    "price": 14060.57,
+    "change_pct": -0.25,
+    "timestamp": "2026-03-05T23:47:55.731951"
+  },
+  {
+    "code": "01801074",
+    "name": "专用设备",
+    "price": 13093.41,
+    "change_pct": 2.36,
+    "timestamp": "2026-03-05T23:47:55.731960"
+  },
+  {
+    "code": "01801151",
+    "name": "化学制药",
+    "price": 11902.66,
+    "change_pct": 1.15,
+    "timestamp": "2026-03-05T23:47:55.731968"
+  },
+  {
+    "code": "01801742",
+    "name": "航空装备Ⅱ",
+    "price": 11827.9,
+    "change_pct": 0.34,
+    "timestamp": "2026-03-05T23:47:55.731976"
   }
 ]

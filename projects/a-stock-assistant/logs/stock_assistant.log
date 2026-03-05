@@ -56,3 +56,26 @@
 2026-03-05 19:20:39,569 - AStockAssistant - INFO - ============================================================
 2026-03-05 19:20:39,570 - AStockAssistant - INFO - A 股交易辅助系统 - 运行完成
 2026-03-05 19:20:39,570 - AStockAssistant - INFO - ============================================================
+2026-03-05 23:47:49,814 - AStockAssistant - INFO - ============================================================
+2026-03-05 23:47:49,815 - AStockAssistant - INFO - A 股交易辅助系统 - 开始运行
+2026-03-05 23:47:49,815 - AStockAssistant - INFO - ============================================================
+2026-03-05 23:47:49,815 - AStockAssistant - INFO - 步骤 1: 获取板块数据...
+2026-03-05 23:47:55,732 - AStockAssistant - INFO - 获取到 20 个板块数据
+2026-03-05 23:47:55,733 - AStockAssistant - INFO - 步骤 2: 分析板块...
+2026-03-05 23:47:55,733 - AStockAssistant - INFO - 激进型板块：5 个
+2026-03-05 23:47:55,733 - AStockAssistant - INFO - 稳健型板块：5 个
+2026-03-05 23:47:55,733 - AStockAssistant - INFO - 步骤 3: 获取板块成分股...
+2026-03-05 23:48:11,195 - AStockAssistant - INFO - 获取到 58 只股票
+2026-03-05 23:48:11,195 - AStockAssistant - INFO - 步骤 4: 筛选股票...
+2026-03-05 23:48:11,196 - AStockAssistant - INFO - 激进型推荐：5 只
+2026-03-05 23:48:11,196 - AStockAssistant - INFO - 稳健型推荐：5 只
+2026-03-05 23:48:11,196 - AStockAssistant - INFO - 步骤 4.5: 短线策略选股...
+2026-03-05 23:48:11,196 - AStockAssistant - INFO - 短线策略推荐：0 只
+2026-03-05 23:48:11,196 - AStockAssistant - INFO - 步骤 5: 生成报告...
+2026-03-05 23:48:11,197 - AStockAssistant - INFO - 步骤 6: 发送飞书推送...
+2026-03-05 23:48:18,612 - AStockAssistant - INFO - ✅ 推送成功
+2026-03-05 23:48:18,612 - AStockAssistant - INFO - 步骤 7: 保存历史数据...
+2026-03-05 23:48:18,613 - AStockAssistant - INFO - ✅ 历史数据已保存：/root/.openclaw/workspace/projects/a-stock-assistant/data/history/report_2026-03-05.json
+2026-03-05 23:48:18,613 - AStockAssistant - INFO - ============================================================
+2026-03-05 23:48:18,613 - AStockAssistant - INFO - A 股交易辅助系统 - 运行完成
+2026-03-05 23:48:18,613 - AStockAssistant - INFO - ============================================================
