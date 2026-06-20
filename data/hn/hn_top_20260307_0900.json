@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47282736,
+    "title": "Plasma Bigscreen – 10-foot interface for KDE plasma",
+    "url": "https://plasma-bigscreen.org",
+    "score": 78,
+    "by": "PaulHoule",
+    "descendants": 20
+  },
+  {
+    "id": 47281593,
+    "title": "this css proves me human",
+    "url": "https://will-keleher.com/posts/this-css-makes-me-human/",
+    "score": 128,
+    "by": "todsacerdoti",
+    "descendants": 45
+  },
+  {
+    "id": 47282230,
+    "title": "C# strings silently kill your SQL Server indexes in Dapper",
+    "url": "https://consultwithgriff.com/dapper-nvarchar-implicit-conversion-performance-trap",
+    "score": 40,
+    "by": "PretzelFisch",
+    "descendants": 26
+  },
+  {
+    "id": 47282390,
+    "title": "Show HN: The Roman Industrial Revolution that could have been (Vol 2)",
+    "url": "https://thelydianstone.com/volume-2",
+    "score": 20,
+    "by": "miki_tyler",
+    "descendants": 11
+  },
+  {
+    "id": 47214708,
+    "title": "Math Notepad",
+    "url": "https://mathnotepad.com",
+    "score": 51,
+    "by": "the-mitr",
+    "descendants": 17
+  },
+  {
+    "id": 47281221,
+    "title": "The Shady World of IP Leasing",
+    "url": "https://acid.vegas/blog/the-shady-world-of-ip-leasing/",
+    "score": 47,
+    "by": "alibarber",
+    "descendants": 22
+  },
+  {
+    "id": 47273854,
+    "title": "Hardening Firefox with Anthropic's Red Team",
+    "url": "https://www.anthropic.com/news/mozilla-firefox-security",
+    "score": 466,
+    "by": "todsacerdoti",
+    "descendants": 133
+  },
+  {
+    "id": 47275236,
+    "title": "Show HN: Moongate – Ultima Online server emulator in .NET 10 with Lua scripting",
+    "url": "https://github.com/moongate-community/moongatev2",
+    "score": 219,
+    "by": "squidleon",
+    "descendants": 129
+  },
+  {
+    "id": 47219462,
+    "title": "Open Camera is a FOSS camera app for Android",
+    "url": "https://opencamera.org.uk/",
+    "score": 207,
+    "by": "tetris11",
+    "descendants": 101
+  },
+  {
+    "id": 47206990,
+    "title": "Apache Otava",
+    "url": "https://otava.apache.org/",
+    "score": 78,
+    "by": "djoldman",
+    "descendants": 5
+  }
+]

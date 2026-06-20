@@ -9,7 +9,8 @@
     "source": "cache",
     "block_name": "其他电源设备Ⅱ",
     "block_change_pct": 4.29,
-    "timestamp": "2026-03-05T19:20:32.079806"
+    "timestamp": "2026-03-05T19:20:32.079806",
+    "market_cap": 1900
   },
   {
     "code": "600036",
@@ -21,7 +22,8 @@
     "source": "cache",
     "block_name": "其他电源设备Ⅱ",
     "block_change_pct": 4.29,
-    "timestamp": "2026-03-05T19:20:32.079813"
+    "timestamp": "2026-03-05T19:20:32.079813",
+    "market_cap": 2500
   },
   {
     "code": "601318",
@@ -33,7 +35,8 @@
     "source": "cache",
     "block_name": "其他电源设备Ⅱ",
     "block_change_pct": 4.29,
-    "timestamp": "2026-03-05T19:20:32.079815"
+    "timestamp": "2026-03-05T19:20:32.079815",
+    "market_cap": 9200
   },
   {
     "code": "600000",
@@ -45,7 +48,8 @@
     "timestamp": "2026-03-03T01:02:34.512790",
     "block_name": "小金属",
     "block_change_pct": -2.33,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 120
   },
   {
     "code": "600036",
@@ -57,7 +61,8 @@
     "timestamp": "2026-03-03T01:02:34.512812",
     "block_name": "小金属",
     "block_change_pct": -2.33,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 2500
   },
   {
     "code": "000001",
@@ -69,7 +74,8 @@
     "timestamp": "2026-03-03T01:02:34.512815",
     "block_name": "小金属",
     "block_change_pct": -2.33,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 1900
   },
   {
     "code": "000002",
@@ -81,7 +87,8 @@
     "timestamp": "2026-03-03T01:02:34.512818",
     "block_name": "小金属",
     "block_change_pct": -2.33,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 102
   },
   {
     "code": "600519",
@@ -93,7 +100,8 @@
     "timestamp": "2026-03-03T01:02:34.512822",
     "block_name": "小金属",
     "block_change_pct": -2.33,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 23500
   },
   {
     "code": "000858",
@@ -105,7 +113,8 @@
     "timestamp": "2026-03-03T01:02:34.512824",
     "block_name": "小金属",
     "block_change_pct": -2.33,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 6800
   },
   {
     "code": "300750",
@@ -117,7 +126,8 @@
     "timestamp": "2026-03-03T01:02:34.512826",
     "block_name": "小金属",
     "block_change_pct": -2.33,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 17000
   },
   {
     "code": "002594",
@@ -129,7 +139,8 @@
     "timestamp": "2026-03-03T01:02:34.512828",
     "block_name": "小金属",
     "block_change_pct": -2.33,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 7500
   },
   {
     "code": "601318",
@@ -141,7 +152,8 @@
     "timestamp": "2026-03-03T01:02:34.512829",
     "block_name": "小金属",
     "block_change_pct": -2.33,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 9200
   },
   {
     "code": "600276",
@@ -153,7 +165,8 @@
     "timestamp": "2026-03-03T01:02:34.512831",
     "block_name": "小金属",
     "block_change_pct": -2.33,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 2800
   },
   {
     "code": "000001",
@@ -165,7 +178,8 @@
     "source": "mock",
     "block_name": "白酒Ⅱ",
     "block_change_pct": 0.02,
-    "timestamp": "2026-03-05T23:48:11.194853"
+    "timestamp": "2026-03-05T23:48:11.194853",
+    "market_cap": 1900
   },
   {
     "code": "600036",
@@ -177,7 +191,8 @@
     "source": "mock",
     "block_name": "白酒Ⅱ",
     "block_change_pct": 0.02,
-    "timestamp": "2026-03-05T23:48:11.194861"
+    "timestamp": "2026-03-05T23:48:11.194861",
+    "market_cap": 2500
   },
   {
     "code": "601318",
@@ -189,7 +204,8 @@
     "source": "mock",
     "block_name": "白酒Ⅱ",
     "block_change_pct": 0.02,
-    "timestamp": "2026-03-05T23:48:11.194862"
+    "timestamp": "2026-03-05T23:48:11.194862",
+    "market_cap": 9200
   },
   {
     "code": "600000",
@@ -201,7 +217,8 @@
     "timestamp": "2026-03-03T01:02:23.481221",
     "block_name": "航天装备Ⅱ",
     "block_change_pct": 1.95,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 120
   },
   {
     "code": "600036",
@@ -213,7 +230,8 @@
     "timestamp": "2026-03-03T01:02:23.481236",
     "block_name": "航天装备Ⅱ",
     "block_change_pct": 1.95,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 2500
   },
   {
     "code": "000001",
@@ -225,7 +243,8 @@
     "timestamp": "2026-03-03T01:02:23.481239",
     "block_name": "航天装备Ⅱ",
     "block_change_pct": 1.95,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 1900
   },
   {
     "code": "000002",
@@ -237,7 +256,8 @@
     "timestamp": "2026-03-03T01:02:23.481241",
     "block_name": "航天装备Ⅱ",
     "block_change_pct": 1.95,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 102
   },
   {
     "code": "600519",
@@ -249,7 +269,8 @@
     "timestamp": "2026-03-03T01:02:23.481249",
     "block_name": "航天装备Ⅱ",
     "block_change_pct": 1.95,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 23500
   },
   {
     "code": "000858",
@@ -261,7 +282,8 @@
     "timestamp": "2026-03-03T01:02:23.481252",
     "block_name": "航天装备Ⅱ",
     "block_change_pct": 1.95,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 6800
   },
   {
     "code": "300750",
@@ -273,7 +295,8 @@
     "timestamp": "2026-03-03T01:02:23.481257",
     "block_name": "航天装备Ⅱ",
     "block_change_pct": 1.95,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 17000
   },
   {
     "code": "002594",
@@ -285,7 +308,8 @@
     "timestamp": "2026-03-03T01:02:23.481259",
     "block_name": "航天装备Ⅱ",
     "block_change_pct": 1.95,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 7500
   },
   {
     "code": "601318",
@@ -297,7 +321,8 @@
     "timestamp": "2026-03-03T01:02:23.481261",
     "block_name": "航天装备Ⅱ",
     "block_change_pct": 1.95,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 9200
   },
   {
     "code": "600276",
@@ -309,7 +334,8 @@
     "timestamp": "2026-03-03T01:02:23.481263",
     "block_name": "航天装备Ⅱ",
     "block_change_pct": 1.95,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 2800
   },
   {
     "code": "600000",
@@ -321,7 +347,8 @@
     "timestamp": "2026-03-03T01:02:19.804125",
     "block_name": "贵金属",
     "block_change_pct": -2.44,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 120
   },
   {
     "code": "600036",
@@ -333,7 +360,8 @@
     "timestamp": "2026-03-03T01:02:19.804140",
     "block_name": "贵金属",
     "block_change_pct": -2.44,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 2500
   },
   {
     "code": "000001",
@@ -345,7 +373,8 @@
     "timestamp": "2026-03-03T01:02:19.804143",
     "block_name": "贵金属",
     "block_change_pct": -2.44,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 1900
   },
   {
     "code": "000002",
@@ -357,7 +386,8 @@
     "timestamp": "2026-03-03T01:02:19.804145",
     "block_name": "贵金属",
     "block_change_pct": -2.44,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 102
   },
   {
     "code": "600519",
@@ -369,7 +399,8 @@
     "timestamp": "2026-03-03T01:02:19.804148",
     "block_name": "贵金属",
     "block_change_pct": -2.44,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 23500
   },
   {
     "code": "000858",
@@ -381,7 +412,8 @@
     "timestamp": "2026-03-03T01:02:19.804150",
     "block_name": "贵金属",
     "block_change_pct": -2.44,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 6800
   },
   {
     "code": "300750",
@@ -393,7 +425,8 @@
     "timestamp": "2026-03-03T01:02:19.804152",
     "block_name": "贵金属",
     "block_change_pct": -2.44,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 17000
   },
   {
     "code": "002594",
@@ -405,7 +438,8 @@
     "timestamp": "2026-03-03T01:02:19.804157",
     "block_name": "贵金属",
     "block_change_pct": -2.44,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 7500
   },
   {
     "code": "601318",
@@ -417,7 +451,8 @@
     "timestamp": "2026-03-03T01:02:19.804160",
     "block_name": "贵金属",
     "block_change_pct": -2.44,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 9200
   },
   {
     "code": "600276",
@@ -429,7 +464,8 @@
     "timestamp": "2026-03-03T01:02:19.804163",
     "block_name": "贵金属",
     "block_change_pct": -2.44,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 2800
   },
   {
     "code": "000001",
@@ -441,7 +477,8 @@
     "source": "mock",
     "block_name": "工程机械",
     "block_change_pct": 1.11,
-    "timestamp": "2026-03-05T23:48:11.194868"
+    "timestamp": "2026-03-05T23:48:11.194868",
+    "market_cap": 1900
   },
   {
     "code": "600036",
@@ -453,7 +490,8 @@
     "source": "mock",
     "block_name": "工程机械",
     "block_change_pct": 1.11,
-    "timestamp": "2026-03-05T23:48:11.194870"
+    "timestamp": "2026-03-05T23:48:11.194870",
+    "market_cap": 2500
   },
   {
     "code": "601318",
@@ -465,7 +503,8 @@
     "source": "mock",
     "block_name": "工程机械",
     "block_change_pct": 1.11,
-    "timestamp": "2026-03-05T23:48:11.194871"
+    "timestamp": "2026-03-05T23:48:11.194871",
+    "market_cap": 9200
   },
   {
     "code": "000001",
@@ -477,7 +516,8 @@
     "source": "mock",
     "block_name": "电池",
     "block_change_pct": 1.97,
-    "timestamp": "2026-03-05T23:48:11.194872"
+    "timestamp": "2026-03-05T23:48:11.194872",
+    "market_cap": 1900
   },
   {
     "code": "600036",
@@ -489,7 +529,8 @@
     "source": "mock",
     "block_name": "电池",
     "block_change_pct": 1.97,
-    "timestamp": "2026-03-05T23:48:11.194873"
+    "timestamp": "2026-03-05T23:48:11.194873",
+    "market_cap": 2500
   },
   {
     "code": "601318",
@@ -501,7 +542,8 @@
     "source": "mock",
     "block_name": "电池",
     "block_change_pct": 1.97,
-    "timestamp": "2026-03-05T23:48:11.194874"
+    "timestamp": "2026-03-05T23:48:11.194874",
+    "market_cap": 9200
   },
   {
     "code": "000001",
@@ -513,7 +555,8 @@
     "source": "mock",
     "block_name": "能源金属",
     "block_change_pct": 0.72,
-    "timestamp": "2026-03-05T23:48:11.194876"
+    "timestamp": "2026-03-05T23:48:11.194876",
+    "market_cap": 1900
   },
   {
     "code": "600036",
@@ -525,7 +568,8 @@
     "source": "mock",
     "block_name": "能源金属",
     "block_change_pct": 0.72,
-    "timestamp": "2026-03-05T23:48:11.194877"
+    "timestamp": "2026-03-05T23:48:11.194877",
+    "market_cap": 2500
   },
   {
     "code": "601318",
@@ -537,7 +581,8 @@
     "source": "mock",
     "block_name": "能源金属",
     "block_change_pct": 0.72,
-    "timestamp": "2026-03-05T23:48:11.194878"
+    "timestamp": "2026-03-05T23:48:11.194878",
+    "market_cap": 9200
   },
   {
     "code": "600000",
@@ -549,7 +594,8 @@
     "timestamp": "2026-03-03T01:02:27.149446",
     "block_name": "地面兵装Ⅱ",
     "block_change_pct": -1.12,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 120
   },
   {
     "code": "600036",
@@ -561,7 +607,8 @@
     "timestamp": "2026-03-03T01:02:27.149461",
     "block_name": "地面兵装Ⅱ",
     "block_change_pct": -1.12,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 2500
   },
   {
     "code": "000001",
@@ -573,7 +620,8 @@
     "timestamp": "2026-03-03T01:02:27.149464",
     "block_name": "地面兵装Ⅱ",
     "block_change_pct": -1.12,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 1900
   },
   {
     "code": "000002",
@@ -585,7 +633,8 @@
     "timestamp": "2026-03-03T01:02:27.149466",
     "block_name": "地面兵装Ⅱ",
     "block_change_pct": -1.12,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 102
   },
   {
     "code": "600519",
@@ -597,7 +646,8 @@
     "timestamp": "2026-03-03T01:02:27.149473",
     "block_name": "地面兵装Ⅱ",
     "block_change_pct": -1.12,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 23500
   },
   {
     "code": "000858",
@@ -609,7 +659,8 @@
     "timestamp": "2026-03-03T01:02:27.149475",
     "block_name": "地面兵装Ⅱ",
     "block_change_pct": -1.12,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 6800
   },
   {
     "code": "300750",
@@ -621,7 +672,8 @@
     "timestamp": "2026-03-03T01:02:27.149477",
     "block_name": "地面兵装Ⅱ",
     "block_change_pct": -1.12,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 17000
   },
   {
     "code": "002594",
@@ -633,7 +685,8 @@
     "timestamp": "2026-03-03T01:02:27.149479",
     "block_name": "地面兵装Ⅱ",
     "block_change_pct": -1.12,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 7500
   },
   {
     "code": "601318",
@@ -645,7 +698,8 @@
     "timestamp": "2026-03-03T01:02:27.149480",
     "block_name": "地面兵装Ⅱ",
     "block_change_pct": -1.12,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 9200
   },
   {
     "code": "600276",
@@ -657,7 +711,8 @@
     "timestamp": "2026-03-03T01:02:27.149482",
     "block_name": "地面兵装Ⅱ",
     "block_change_pct": -1.12,
-    "source": "cache"
+    "source": "cache",
+    "market_cap": 2800
   },
   {
     "code": "000001",
@@ -669,7 +724,8 @@
     "source": "mock",
     "block_name": "自动化设备",
     "block_change_pct": 2.21,
-    "timestamp": "2026-03-05T23:48:11.194882"
+    "timestamp": "2026-03-05T23:48:11.194882",
+    "market_cap": 1900
   },
   {
     "code": "600036",
@@ -681,7 +737,8 @@
     "source": "mock",
     "block_name": "自动化设备",
     "block_change_pct": 2.21,
-    "timestamp": "2026-03-05T23:48:11.194883"
+    "timestamp": "2026-03-05T23:48:11.194883",
+    "market_cap": 2500
   },
   {
     "code": "601318",
@@ -693,6 +750,7 @@
     "source": "mock",
     "block_name": "自动化设备",
     "block_change_pct": 2.21,
-    "timestamp": "2026-03-05T23:48:11.194884"
+    "timestamp": "2026-03-05T23:48:11.194884",
+    "market_cap": 9200
   }
 ]

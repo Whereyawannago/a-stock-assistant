@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47939579,
+    "title": "Ghostty is leaving GitHub",
+    "url": "https://mitchellh.com/writing/ghostty-leaving-github",
+    "score": 1569,
+    "by": "WadeGrimridge",
+    "descendants": 496
+  },
+  {
+    "id": 47942437,
+    "title": "ChatGPT serves ads. Here's the full attribution loop",
+    "url": "https://www.buchodi.com/how-chatgpt-serves-ads-heres-the-full-attribution-loop/",
+    "score": 90,
+    "by": "lmbbuchodi",
+    "descendants": 34
+  },
+  {
+    "id": 47940921,
+    "title": "Before GitHub",
+    "url": "https://lucumr.pocoo.org/2026/4/28/before-github/",
+    "score": 239,
+    "by": "mlex",
+    "descendants": 63
+  },
+  {
+    "id": 47942492,
+    "title": "Claude system prompt bug wastes user money and bricks managed agents",
+    "url": "https://github.com/anthropics/claude-code/issues/49363",
+    "score": 39,
+    "by": "thomashobohm",
+    "descendants": 10
+  },
+  {
+    "id": 47941590,
+    "title": "Carrot Disclosure: Forgejo",
+    "url": "https://dustri.org/b/carrot-disclosure-forgejo.html",
+    "score": 86,
+    "by": "bo0tzz",
+    "descendants": 24
+  },
+  {
+    "id": 47939320,
+    "title": "OpenAI models coming to Amazon Bedrock: Interview with OpenAI and AWS CEOs",
+    "url": "https://stratechery.com/2026/an-interview-with-openai-ceo-sam-altman-and-aws-ceo-matt-garman-about-bedrock-managed-agents/",
+    "score": 174,
+    "by": "translocator",
+    "descendants": 64
+  },
+  {
+    "id": 47942386,
+    "title": "Claude for Creative Work",
+    "url": "https://www.anthropic.com/news/claude-for-creative-work",
+    "score": 20,
+    "by": "elsewhen",
+    "descendants": 12
+  },
+  {
+    "id": 47940389,
+    "title": "I won a championship that doesn't exist",
+    "url": "https://ron.stoner.com/How_I_Won_a_Championship_That_Doesnt_Exist/",
+    "score": 75,
+    "by": "SEJeff",
+    "descendants": 53
+  },
+  {
+    "id": 47885644,
+    "title": "Intel Arc Pro B70 Review",
+    "url": "https://www.pugetsystems.com/labs/articles/intel-arc-pro-b70-review/",
+    "score": 103,
+    "by": "zdw",
+    "descendants": 61
+  },
+  {
+    "id": 47921610,
+    "title": "Behavioral timescale synaptic plasticity rewires the brain after an experience",
+    "url": "https://www.quantamagazine.org/a-new-type-of-neuroplasticity-rewires-the-brain-after-a-single-experience-20260424/",
+    "score": 52,
+    "by": "ibobev",
+    "descendants": 0
+  }
+]

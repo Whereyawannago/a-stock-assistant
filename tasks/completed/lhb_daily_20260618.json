@@ -1,0 +1,9 @@
+{
+  "type": "lhb_daily_push",
+  "created": "2026-06-18T09:00:56.926045",
+  "message": "📊 龙虎榜日报 - 2026-06-18\n\n⚠️ 今日暂无龙虎榜数据\n\n可能原因：\n• 非交易日\n• 无股票上榜\n• 数据源维护中",
+  "status": "sent",
+  "sent_at": "2026-06-18T01:24:00Z",
+  "messageId": "om_x100b6c00c339acacb327c332b4038ac",
+  "target": "user:ou_efdd3e7debbcc2b63b75f24ca4902998"
+}

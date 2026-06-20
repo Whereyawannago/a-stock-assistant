@@ -8,7 +8,8 @@
     "turnover": 42500000,
     "timestamp": "2026-03-03T01:02:19.804125",
     "block_name": "贵金属",
-    "block_change_pct": 10.24
+    "block_change_pct": 10.24,
+    "market_cap": 120
   },
   {
     "code": "600036",
@@ -19,7 +20,8 @@
     "turnover": 281600000,
     "timestamp": "2026-03-03T01:02:19.804140",
     "block_name": "贵金属",
-    "block_change_pct": 10.24
+    "block_change_pct": 10.24,
+    "market_cap": 2500
   },
   {
     "code": "000001",
@@ -30,7 +32,8 @@
     "turnover": 64800000,
     "timestamp": "2026-03-03T01:02:19.804143",
     "block_name": "贵金属",
-    "block_change_pct": 10.24
+    "block_change_pct": 10.24,
+    "market_cap": 1900
   },
   {
     "code": "000002",
@@ -41,7 +44,8 @@
     "turnover": 30000000,
     "timestamp": "2026-03-03T01:02:19.804145",
     "block_name": "贵金属",
-    "block_change_pct": 10.24
+    "block_change_pct": 10.24,
+    "market_cap": 102
   },
   {
     "code": "600519",
@@ -52,7 +56,8 @@
     "turnover": 840000000,
     "timestamp": "2026-03-03T01:02:19.804148",
     "block_name": "贵金属",
-    "block_change_pct": 10.24
+    "block_change_pct": 10.24,
+    "market_cap": 23500
   },
   {
     "code": "000858",
@@ -63,7 +68,8 @@
     "turnover": 135500000,
     "timestamp": "2026-03-03T01:02:19.804150",
     "block_name": "贵金属",
-    "block_change_pct": 10.24
+    "block_change_pct": 10.24,
+    "market_cap": 6800
   },
   {
     "code": "300750",
@@ -74,7 +80,8 @@
     "turnover": 555000000,
     "timestamp": "2026-03-03T01:02:19.804152",
     "block_name": "贵金属",
-    "block_change_pct": 10.24
+    "block_change_pct": 10.24,
+    "market_cap": 17000
   },
   {
     "code": "002594",
@@ -85,7 +92,8 @@
     "turnover": 440000000,
     "timestamp": "2026-03-03T01:02:19.804157",
     "block_name": "贵金属",
-    "block_change_pct": 10.24
+    "block_change_pct": 10.24,
+    "market_cap": 7500
   },
   {
     "code": "601318",
@@ -96,7 +104,8 @@
     "turnover": 297500000,
     "timestamp": "2026-03-03T01:02:19.804160",
     "block_name": "贵金属",
-    "block_change_pct": 10.24
+    "block_change_pct": 10.24,
+    "market_cap": 9200
   },
   {
     "code": "600276",
@@ -107,7 +116,8 @@
     "turnover": 112500000,
     "timestamp": "2026-03-03T01:02:19.804163",
     "block_name": "贵金属",
-    "block_change_pct": 10.24
+    "block_change_pct": 10.24,
+    "market_cap": 2800
   },
   {
     "code": "600000",
@@ -118,7 +128,8 @@
     "turnover": 42500000,
     "timestamp": "2026-03-03T01:02:23.481221",
     "block_name": "航天装备Ⅱ",
-    "block_change_pct": 6.45
+    "block_change_pct": 6.45,
+    "market_cap": 120
   },
   {
     "code": "600036",
@@ -129,7 +140,8 @@
     "turnover": 281600000,
     "timestamp": "2026-03-03T01:02:23.481236",
     "block_name": "航天装备Ⅱ",
-    "block_change_pct": 6.45
+    "block_change_pct": 6.45,
+    "market_cap": 2500
   },
   {
     "code": "000001",
@@ -140,7 +152,8 @@
     "turnover": 64800000,
     "timestamp": "2026-03-03T01:02:23.481239",
     "block_name": "航天装备Ⅱ",
-    "block_change_pct": 6.45
+    "block_change_pct": 6.45,
+    "market_cap": 1900
   },
   {
     "code": "000002",
@@ -151,7 +164,8 @@
     "turnover": 30000000,
     "timestamp": "2026-03-03T01:02:23.481241",
     "block_name": "航天装备Ⅱ",
-    "block_change_pct": 6.45
+    "block_change_pct": 6.45,
+    "market_cap": 102
   },
   {
     "code": "600519",
@@ -162,7 +176,8 @@
     "turnover": 840000000,
     "timestamp": "2026-03-03T01:02:23.481249",
     "block_name": "航天装备Ⅱ",
-    "block_change_pct": 6.45
+    "block_change_pct": 6.45,
+    "market_cap": 23500
   },
   {
     "code": "000858",
@@ -173,7 +188,8 @@
     "turnover": 135500000,
     "timestamp": "2026-03-03T01:02:23.481252",
     "block_name": "航天装备Ⅱ",
-    "block_change_pct": 6.45
+    "block_change_pct": 6.45,
+    "market_cap": 6800
   },
   {
     "code": "300750",
@@ -184,7 +200,8 @@
     "turnover": 555000000,
     "timestamp": "2026-03-03T01:02:23.481257",
     "block_name": "航天装备Ⅱ",
-    "block_change_pct": 6.45
+    "block_change_pct": 6.45,
+    "market_cap": 17000
   },
   {
     "code": "002594",
@@ -195,7 +212,8 @@
     "turnover": 440000000,
     "timestamp": "2026-03-03T01:02:23.481259",
     "block_name": "航天装备Ⅱ",
-    "block_change_pct": 6.45
+    "block_change_pct": 6.45,
+    "market_cap": 7500
   },
   {
     "code": "601318",
@@ -206,7 +224,8 @@
     "turnover": 297500000,
     "timestamp": "2026-03-03T01:02:23.481261",
     "block_name": "航天装备Ⅱ",
-    "block_change_pct": 6.45
+    "block_change_pct": 6.45,
+    "market_cap": 9200
   },
   {
     "code": "600276",
@@ -217,7 +236,8 @@
     "turnover": 112500000,
     "timestamp": "2026-03-03T01:02:23.481263",
     "block_name": "航天装备Ⅱ",
-    "block_change_pct": 6.45
+    "block_change_pct": 6.45,
+    "market_cap": 2800
   },
   {
     "code": "600000",
@@ -228,7 +248,8 @@
     "turnover": 42500000,
     "timestamp": "2026-03-03T01:02:27.149446",
     "block_name": "地面兵装Ⅱ",
-    "block_change_pct": 6.02
+    "block_change_pct": 6.02,
+    "market_cap": 120
   },
   {
     "code": "600036",
@@ -239,7 +260,8 @@
     "turnover": 281600000,
     "timestamp": "2026-03-03T01:02:27.149461",
     "block_name": "地面兵装Ⅱ",
-    "block_change_pct": 6.02
+    "block_change_pct": 6.02,
+    "market_cap": 2500
   },
   {
     "code": "000001",
@@ -250,7 +272,8 @@
     "turnover": 64800000,
     "timestamp": "2026-03-03T01:02:27.149464",
     "block_name": "地面兵装Ⅱ",
-    "block_change_pct": 6.02
+    "block_change_pct": 6.02,
+    "market_cap": 1900
   },
   {
     "code": "000002",
@@ -261,7 +284,8 @@
     "turnover": 30000000,
     "timestamp": "2026-03-03T01:02:27.149466",
     "block_name": "地面兵装Ⅱ",
-    "block_change_pct": 6.02
+    "block_change_pct": 6.02,
+    "market_cap": 102
   },
   {
     "code": "600519",
@@ -272,7 +296,8 @@
     "turnover": 840000000,
     "timestamp": "2026-03-03T01:02:27.149473",
     "block_name": "地面兵装Ⅱ",
-    "block_change_pct": 6.02
+    "block_change_pct": 6.02,
+    "market_cap": 23500
   },
   {
     "code": "000858",
@@ -283,7 +308,8 @@
     "turnover": 135500000,
     "timestamp": "2026-03-03T01:02:27.149475",
     "block_name": "地面兵装Ⅱ",
-    "block_change_pct": 6.02
+    "block_change_pct": 6.02,
+    "market_cap": 6800
   },
   {
     "code": "300750",
@@ -294,7 +320,8 @@
     "turnover": 555000000,
     "timestamp": "2026-03-03T01:02:27.149477",
     "block_name": "地面兵装Ⅱ",
-    "block_change_pct": 6.02
+    "block_change_pct": 6.02,
+    "market_cap": 17000
   },
   {
     "code": "002594",
@@ -305,7 +332,8 @@
     "turnover": 440000000,
     "timestamp": "2026-03-03T01:02:27.149479",
     "block_name": "地面兵装Ⅱ",
-    "block_change_pct": 6.02
+    "block_change_pct": 6.02,
+    "market_cap": 7500
   },
   {
     "code": "601318",
@@ -316,7 +344,8 @@
     "turnover": 297500000,
     "timestamp": "2026-03-03T01:02:27.149480",
     "block_name": "地面兵装Ⅱ",
-    "block_change_pct": 6.02
+    "block_change_pct": 6.02,
+    "market_cap": 9200
   },
   {
     "code": "600276",
@@ -327,7 +356,8 @@
     "turnover": 112500000,
     "timestamp": "2026-03-03T01:02:27.149482",
     "block_name": "地面兵装Ⅱ",
-    "block_change_pct": 6.02
+    "block_change_pct": 6.02,
+    "market_cap": 2800
   },
   {
     "code": "600000",
@@ -338,7 +368,8 @@
     "turnover": 42500000,
     "timestamp": "2026-03-03T01:02:30.825515",
     "block_name": "乘用车",
-    "block_change_pct": 3.78
+    "block_change_pct": 3.78,
+    "market_cap": 120
   },
   {
     "code": "600036",
@@ -349,7 +380,8 @@
     "turnover": 281600000,
     "timestamp": "2026-03-03T01:02:30.825532",
     "block_name": "乘用车",
-    "block_change_pct": 3.78
+    "block_change_pct": 3.78,
+    "market_cap": 2500
   },
   {
     "code": "000001",
@@ -360,7 +392,8 @@
     "turnover": 64800000,
     "timestamp": "2026-03-03T01:02:30.825536",
     "block_name": "乘用车",
-    "block_change_pct": 3.78
+    "block_change_pct": 3.78,
+    "market_cap": 1900
   },
   {
     "code": "000002",
@@ -371,7 +404,8 @@
     "turnover": 30000000,
     "timestamp": "2026-03-03T01:02:30.825540",
     "block_name": "乘用车",
-    "block_change_pct": 3.78
+    "block_change_pct": 3.78,
+    "market_cap": 102
   },
   {
     "code": "600519",
@@ -382,7 +416,8 @@
     "turnover": 840000000,
     "timestamp": "2026-03-03T01:02:30.825543",
     "block_name": "乘用车",
-    "block_change_pct": 3.78
+    "block_change_pct": 3.78,
+    "market_cap": 23500
   },
   {
     "code": "000858",
@@ -393,7 +428,8 @@
     "turnover": 135500000,
     "timestamp": "2026-03-03T01:02:30.825547",
     "block_name": "乘用车",
-    "block_change_pct": 3.78
+    "block_change_pct": 3.78,
+    "market_cap": 6800
   },
   {
     "code": "300750",
@@ -404,7 +440,8 @@
     "turnover": 555000000,
     "timestamp": "2026-03-03T01:02:30.825575",
     "block_name": "乘用车",
-    "block_change_pct": 3.78
+    "block_change_pct": 3.78,
+    "market_cap": 17000
   },
   {
     "code": "002594",
@@ -415,7 +452,8 @@
     "turnover": 440000000,
     "timestamp": "2026-03-03T01:02:30.825578",
     "block_name": "乘用车",
-    "block_change_pct": 3.78
+    "block_change_pct": 3.78,
+    "market_cap": 7500
   },
   {
     "code": "601318",
@@ -426,7 +464,8 @@
     "turnover": 297500000,
     "timestamp": "2026-03-03T01:02:30.825579",
     "block_name": "乘用车",
-    "block_change_pct": 3.78
+    "block_change_pct": 3.78,
+    "market_cap": 9200
   },
   {
     "code": "600276",
@@ -437,7 +476,8 @@
     "turnover": 112500000,
     "timestamp": "2026-03-03T01:02:30.825582",
     "block_name": "乘用车",
-    "block_change_pct": 3.78
+    "block_change_pct": 3.78,
+    "market_cap": 2800
   },
   {
     "code": "600000",
@@ -448,7 +488,8 @@
     "turnover": 42500000,
     "timestamp": "2026-03-03T01:02:34.512790",
     "block_name": "小金属",
-    "block_change_pct": 2.32
+    "block_change_pct": 2.32,
+    "market_cap": 120
   },
   {
     "code": "600036",
@@ -459,7 +500,8 @@
     "turnover": 281600000,
     "timestamp": "2026-03-03T01:02:34.512812",
     "block_name": "小金属",
-    "block_change_pct": 2.32
+    "block_change_pct": 2.32,
+    "market_cap": 2500
   },
   {
     "code": "000001",
@@ -470,7 +512,8 @@
     "turnover": 64800000,
     "timestamp": "2026-03-03T01:02:34.512815",
     "block_name": "小金属",
-    "block_change_pct": 2.32
+    "block_change_pct": 2.32,
+    "market_cap": 1900
   },
   {
     "code": "000002",
@@ -481,7 +524,8 @@
     "turnover": 30000000,
     "timestamp": "2026-03-03T01:02:34.512818",
     "block_name": "小金属",
-    "block_change_pct": 2.32
+    "block_change_pct": 2.32,
+    "market_cap": 102
   },
   {
     "code": "600519",
@@ -492,7 +536,8 @@
     "turnover": 840000000,
     "timestamp": "2026-03-03T01:02:34.512822",
     "block_name": "小金属",
-    "block_change_pct": 2.32
+    "block_change_pct": 2.32,
+    "market_cap": 23500
   },
   {
     "code": "000858",
@@ -503,7 +548,8 @@
     "turnover": 135500000,
     "timestamp": "2026-03-03T01:02:34.512824",
     "block_name": "小金属",
-    "block_change_pct": 2.32
+    "block_change_pct": 2.32,
+    "market_cap": 6800
   },
   {
     "code": "300750",
@@ -514,7 +560,8 @@
     "turnover": 555000000,
     "timestamp": "2026-03-03T01:02:34.512826",
     "block_name": "小金属",
-    "block_change_pct": 2.32
+    "block_change_pct": 2.32,
+    "market_cap": 17000
   },
   {
     "code": "002594",
@@ -525,7 +572,8 @@
     "turnover": 440000000,
     "timestamp": "2026-03-03T01:02:34.512828",
     "block_name": "小金属",
-    "block_change_pct": 2.32
+    "block_change_pct": 2.32,
+    "market_cap": 7500
   },
   {
     "code": "601318",
@@ -536,7 +584,8 @@
     "turnover": 297500000,
     "timestamp": "2026-03-03T01:02:34.512829",
     "block_name": "小金属",
-    "block_change_pct": 2.32
+    "block_change_pct": 2.32,
+    "market_cap": 9200
   },
   {
     "code": "600276",
@@ -547,6 +596,7 @@
     "turnover": 112500000,
     "timestamp": "2026-03-03T01:02:34.512831",
     "block_name": "小金属",
-    "block_change_pct": 2.32
+    "block_change_pct": 2.32,
+    "market_cap": 2800
   }
 ]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 48086190,
+    "title": "Hardware Attestation as Monopoly Enabler",
+    "url": "https://grapheneos.social/@GrapheneOS/116550899908879585",
+    "score": 824,
+    "by": "ChuckMcM",
+    "descendants": 309
+  },
+  {
+    "id": 48085821,
+    "title": "Local AI needs to be the norm",
+    "url": "https://unix.foo/posts/local-ai-needs-to-be-norm/",
+    "score": 506,
+    "by": "cylo",
+    "descendants": 250
+  },
+  {
+    "id": 48089091,
+    "title": "Running local models on an M4 with 24GB memory",
+    "url": "https://jola.dev/posts/running-local-models-on-m4",
+    "score": 53,
+    "by": "shintoist",
+    "descendants": 32
+  },
+  {
+    "id": 48086082,
+    "title": "Incident Report: CVE-2024-YIKES",
+    "url": "https://nesbitt.io/2026/02/03/incident-report-cve-2024-yikes.html",
+    "score": 369,
+    "by": "miniBill",
+    "descendants": 90
+  },
+  {
+    "id": 48088576,
+    "title": "Obsidian plugin was abused to deploy a remote access trojan",
+    "url": "https://cyber.netsecops.io/articles/obsidian-plugin-abused-in-campaign-to-deploy-phantom-pulse-rat/",
+    "score": 56,
+    "by": "cmbailey",
+    "descendants": 25
+  },
+  {
+    "id": 48089531,
+    "title": "Make America AI Ready: Strengths, Weaknesses, and Recommendations",
+    "url": "https://blog.citp.princeton.edu/2026/05/05/make-america-ai-ready-strengths-weaknesses-and-recommendations/",
+    "score": 8,
+    "by": "Kye",
+    "descendants": 1
+  },
+  {
+    "id": 48085993,
+    "title": "Ask HN: What are you working on? (May 2026)",
+    "url": "",
+    "score": 118,
+    "by": "david927",
+    "descendants": 425
+  },
+  {
+    "id": 48050666,
+    "title": "First tunnel element of the Fehmarnbelt Tunnel immersed",
+    "url": "https://www.arup.com/en-us/news/first-fehmarnbelt-tunnel-element-lowered/",
+    "score": 36,
+    "by": "robin_reala",
+    "descendants": 9
+  },
+  {
+    "id": 48067698,
+    "title": "Guy Goma's Accidental BBC Interview Lives on After 20 Years",
+    "url": "https://www.nytimes.com/2026/05/06/business/media/bbc-guy-goma-interview.html",
+    "score": 39,
+    "by": "nxobject",
+    "descendants": 10
+  },
+  {
+    "id": 48089263,
+    "title": "PS3 Emulator Devs Politely Ask That People Stop Flooding It with AI PRs",
+    "url": "https://kotaku.com/playstation-3-emulator-devs-politely-ask-that-people-stop-flooding-it-with-ai-code-pull-requests-2000694656",
+    "score": 50,
+    "by": "stalfosknight",
+    "descendants": 15
+  }
+]

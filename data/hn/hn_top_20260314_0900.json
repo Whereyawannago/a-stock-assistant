@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47367129,
+    "title": "1M context is now generally available for Opus 4.6 and Sonnet 4.6",
+    "url": "https://claude.com/blog/1m-context-ga",
+    "score": 102,
+    "by": "meetpateltech",
+    "descendants": 18
+  },
+  {
+    "id": 47371064,
+    "title": "I Found 39 Algolia Admin Keys Exposed Across Open Source Documentation Sites",
+    "url": "https://benzimmermann.dev/blog/algolia-docsearch-admin-keys",
+    "score": 63,
+    "by": "kernelrocks",
+    "descendants": 17
+  },
+  {
+    "id": 47363754,
+    "title": "Can I run AI locally?",
+    "url": "https://www.canirun.ai/",
+    "score": 898,
+    "by": "ricardbejarano",
+    "descendants": 235
+  },
+  {
+    "id": 47336100,
+    "title": "Show HN: Channel Surfer – Watch YouTube like it’s cable TV",
+    "url": "https://channelsurfer.tv",
+    "score": 396,
+    "by": "kilroy123",
+    "descendants": 136
+  },
+  {
+    "id": 47368033,
+    "title": "Mouser: An open source alternative to Logi-Plus mouse software",
+    "url": "https://github.com/TomBadash/MouseControl",
+    "score": 177,
+    "by": "avionics-guy",
+    "descendants": 56
+  },
+  {
+    "id": 47367932,
+    "title": "Hammerspoon",
+    "url": "https://github.com/Hammerspoon/hammerspoon",
+    "score": 193,
+    "by": "tosh",
+    "descendants": 75
+  },
+  {
+    "id": 47363584,
+    "title": "Qatar helium shutdown puts chip supply chain on a two-week clock",
+    "url": "https://www.tomshardware.com/tech-industry/qatar-helium-shutdown-puts-chip-supply-chain-on-a-two-week-clock",
+    "score": 400,
+    "by": "johnbarron",
+    "descendants": 376
+  },
+  {
+    "id": 47321579,
+    "title": "OpenTelemetry for Rust Developers",
+    "url": "https://signoz.io/blog/opentelemetry-rust/",
+    "score": 21,
+    "by": "dhruv_ahuja",
+    "descendants": 3
+  },
+  {
+    "id": 47370822,
+    "title": "Human Rights Watch says drone strikes in Haiti have killed nearly 1,250 people",
+    "url": "https://haitiantimes.com/2026/03/11/hrw-condemns-haiti-drone-strikes-killing-children/",
+    "score": 110,
+    "by": "e12e",
+    "descendants": 48
+  },
+  {
+    "id": 47364729,
+    "title": "Parallels confirms MacBook Neo can run Windows in a virtual machine",
+    "url": "https://www.macrumors.com/2026/03/13/macbook-neo-runs-windows-11-vm/",
+    "score": 183,
+    "by": "tosh",
+    "descendants": 242
+  }
+]

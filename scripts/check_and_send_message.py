@@ -29,7 +29,7 @@ def send_feishu_message(message, target_user):
     """使用 openclaw message 命令发送飞书消息"""
     try:
         cmd = [
-            "openclaw", "message", "send",
+            "/usr/local/bin/openclaw", "message", "send",
             "--channel", "feishu",
             "--target", f"user:{target_user}",
             "--message", message
@@ -141,7 +141,7 @@ def check_and_send_new_task(task_file):
                 target = "ou_efdd3e7debbcc2b63b75f24ca4902998"
             
             cmd = [
-                "openclaw", "message", "send",
+                "/usr/local/bin/openclaw", "message", "send",
                 "--channel", "feishu",
                 "--target", f"user:{target}",
                 "--message", message

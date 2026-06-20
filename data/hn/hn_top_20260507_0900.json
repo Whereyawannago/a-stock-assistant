@@ -1,0 +1,82 @@
+[
+  {
+    "id": 48037555,
+    "title": "Valve releases Steam Controller CAD files under Creative Commons license",
+    "url": "https://www.digitalfoundry.net/news/2026/05/valve-releases-steam-controller-cad-files-under-creative-commons-license",
+    "score": 1017,
+    "by": "haunter",
+    "descendants": 336
+  },
+  {
+    "id": 48038001,
+    "title": "Appearing productive in the workplace",
+    "url": "https://nooneshappy.com/article/appearing-productive-in-the-workplace/",
+    "score": 672,
+    "by": "diebillionaires",
+    "descendants": 262
+  },
+  {
+    "id": 48037128,
+    "title": "Vibe coding and agentic engineering are getting closer than I'd like",
+    "url": "https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/",
+    "score": 372,
+    "by": "e12e",
+    "descendants": 399
+  },
+  {
+    "id": 48038827,
+    "title": "From Supabase to Clerk to Better Auth",
+    "url": "https://blog.val.town/better-auth",
+    "score": 198,
+    "by": "stevekrouse",
+    "descendants": 118
+  },
+  {
+    "id": 48039362,
+    "title": "Google Cloud fraud defense, the next evolution of reCAPTCHA",
+    "url": "https://cloud.google.com/blog/products/identity-security/introducing-google-cloud-fraud-defense-the-next-evolution-of-recaptcha/",
+    "score": 199,
+    "by": "unforgivenpasta",
+    "descendants": 193
+  },
+  {
+    "id": 48006967,
+    "title": "The bottleneck was never the code",
+    "url": "https://www.thetypicalset.com/blog/thoughts-on-coding-agents",
+    "score": 494,
+    "by": "Anon84",
+    "descendants": 325
+  },
+  {
+    "id": 48040002,
+    "title": "Learning the Integral of a Diffusion Model",
+    "url": "https://sander.ai/2026/05/06/flow-maps.html",
+    "score": 89,
+    "by": "benanne",
+    "descendants": 17
+  },
+  {
+    "id": 48021901,
+    "title": "Community firmware for the Xteink X4 e-paper reader",
+    "url": "https://github.com/crosspoint-reader/crosspoint-reader",
+    "score": 43,
+    "by": "dmos62",
+    "descendants": 14
+  },
+  {
+    "id": 48038257,
+    "title": "Show HN: Hallucinopedia",
+    "url": "http://halupedia.com/",
+    "score": 140,
+    "by": "bstrama",
+    "descendants": 137
+  },
+  {
+    "id": 48037724,
+    "title": "Show HN: Tilde.run – Agent sandbox with a transactional, versioned filesystem",
+    "url": "https://tilde.run/",
+    "score": 124,
+    "by": "ozkatz",
+    "descendants": 90
+  }
+]

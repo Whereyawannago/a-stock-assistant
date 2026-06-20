@@ -34,10 +34,18 @@ def generate_report(date, aggressive_blocks, conservative_blocks,
         report += f"{i}. {block['name']}: {block['change_pct']:+.2f}%\n"
     
     report += "\n🎯 推荐个股:\n"
-    for i, stock in enumerate(aggressive_stocks[:5], 1):
+    for i, stock in enumerate(aggressive_stocks[:6], 1):
         score = calculate_stock_score(stock, "aggressive")
-        report += f"{i}. **{stock['name']}** ({stock['code']})\n"
-        report += f"   💰 {stock['change_pct']:+.2f}% | 📊 成交额:{stock.get('turnover', 0)/100000000:.1f}亿 | 得分:{score}\n"
+        market_cap = stock.get('market_cap', 0)
+        # 判断市值分层
+        if market_cap < 200:
+            cap_tag = "小盘"
+        elif market_cap < 1000:
+            cap_tag = "中盘"
+        else:
+            cap_tag = "大盘"
+        report += f"{i}. **{stock['name']}** ({stock['code']}) [{cap_tag}]\n"
+        report += f"   💰 {stock['change_pct']:+.2f}% | 📊 成交额:{stock.get('turnover', 0)/100000000:.1f}亿 | 💼 流通:{market_cap}亿 | 得分:{score}\n"
         report += f"   📁 所属：{stock.get('block_name', 'N/A')}\n\n"
     
     report += """━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -51,10 +59,18 @@ def generate_report(date, aggressive_blocks, conservative_blocks,
         report += f"{i}. {block['name']}: {block['change_pct']:+.2f}%\n"
     
     report += "\n🎯 推荐个股:\n"
-    for i, stock in enumerate(conservative_stocks[:5], 1):
+    for i, stock in enumerate(conservative_stocks[:6], 1):
         score = calculate_stock_score(stock, "conservative")
-        report += f"{i}. **{stock['name']}** ({stock['code']})\n"
-        report += f"   💰 {stock['change_pct']:+.2f}% | 📊 成交额:{stock.get('turnover', 0)/100000000:.1f}亿 | 得分:{score}\n"
+        market_cap = stock.get('market_cap', 0)
+        # 判断市值分层
+        if market_cap < 200:
+            cap_tag = "小盘"
+        elif market_cap < 1000:
+            cap_tag = "中盘"
+        else:
+            cap_tag = "大盘"
+        report += f"{i}. **{stock['name']}** ({stock['code']}) [{cap_tag}]\n"
+        report += f"   💰 {stock['change_pct']:+.2f}% | 📊 成交额:{stock.get('turnover', 0)/100000000:.1f}亿 | 💼 流通:{market_cap}亿 | 得分:{score}\n"
         report += f"   📁 所属：{stock.get('block_name', 'N/A')}\n\n"
     
     # 添加短线策略部分
@@ -118,7 +134,12 @@ def generate_report(date, aggressive_blocks, conservative_blocks,
 📊 数据说明:
 • 数据来源：腾讯财经
 • 更新时间：{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}
-• 策略版本：v0.3.0 (含短线策略)
+• 策略版本：v0.5.0 (分层筛选：小/中/大盘)
+• 筛选条件：
+  - 小盘股：50-200 亿 (每层 2 只)
+  - 中盘股：200-1000 亿 (每层 2 只)
+  - 大盘股：1000-5000 亿 (每层 2 只)
+  - 仅上交所/深交所股票
 """
     
     # 保存报告
@@ -157,11 +178,11 @@ def generate_report(date, aggressive_blocks, conservative_blocks,
 def send_feishu_push(report, target_user="ou_efdd3e7debbcc2b63b75f24ca4902998"):
     """发送飞书推送"""
     try:
-        # 使用 openclaw message 命令直接发送
+        # 使用 openclaw message 命令直接发送（使用完整路径，适配 cron 环境）
         import subprocess
         
         cmd = [
-            "openclaw", "message", "send",
+            "/usr/local/bin/openclaw", "message", "send",
             "--channel", "feishu",
             "--target", f"user:{target_user}",
             "--message", report

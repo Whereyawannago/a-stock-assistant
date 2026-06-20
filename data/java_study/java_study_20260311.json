@@ -1,0 +1,8 @@
+{
+  "date": "2026-03-11",
+  "topic": "数据库连接 (JDBC)",
+  "plan": "Connection、Statement、ResultSet、事务",
+  "created": "2026-03-11T21:30:01.494561",
+  "completed": false,
+  "notes": ""
+}

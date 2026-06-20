@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47928828,
+    "title": "To My Students",
+    "url": "http://ozark.hendrix.edu/~yorgey/forest/00FD/index.xml",
+    "score": 173,
+    "by": "marvinborner",
+    "descendants": 66
+  },
+  {
+    "id": 47928554,
+    "title": "New Integrated by Design FreeBSD Book",
+    "url": "https://vivianvoss.net/blog/integrated-by-design-launch",
+    "score": 45,
+    "by": "vermaden",
+    "descendants": 7
+  },
+  {
+    "id": 47921248,
+    "title": "Microsoft and OpenAI end their exclusive and revenue-sharing deal",
+    "url": "https://www.bloomberg.com/news/articles/2026-04-27/microsoft-to-stop-sharing-revenue-with-main-ai-partner-openai",
+    "score": 737,
+    "by": "helsinkiandrew",
+    "descendants": 647
+  },
+  {
+    "id": 47927903,
+    "title": "Talkie: a 13B vintage language model from 1930",
+    "url": "https://talkie-lm.com/introducing-talkie",
+    "score": 61,
+    "by": "jekude",
+    "descendants": 17
+  },
+  {
+    "id": 47906942,
+    "title": "Meetings Are Forcing Functions",
+    "url": "https://www.mooreds.com/wordpress/archives/3734",
+    "score": 27,
+    "by": "zdw",
+    "descendants": 7
+  },
+  {
+    "id": 47927070,
+    "title": "Three men are facing charges in Toronto SMS Blaster arrests",
+    "url": "https://www.tps.ca/media-centre/stories/unprecedented-sms-blaster-arrests/",
+    "score": 77,
+    "by": "gnabgib",
+    "descendants": 42
+  },
+  {
+    "id": 47924813,
+    "title": "Easyduino: Open Source PCB Devboards for KiCad",
+    "url": "https://github.com/Hanqaqa/Easyduino",
+    "score": 167,
+    "by": "Hanqaqa",
+    "descendants": 24
+  },
+  {
+    "id": 47926861,
+    "title": "Is my blue your blue?",
+    "url": "https://ismy.blue/",
+    "score": 307,
+    "by": "theogravity",
+    "descendants": 211
+  },
+  {
+    "id": 47928885,
+    "title": "Generative AI Vegetarianism",
+    "url": "https://sboots.ca/2026/03/11/generative-ai-vegetarianism/",
+    "score": 7,
+    "by": "marvinborner",
+    "descendants": 9
+  },
+  {
+    "id": 47903439,
+    "title": "The quiet resurgence of RF engineering",
+    "url": "https://atempleton.bearblog.dev/quiet-resurgence-of-rf-engineering/",
+    "score": 122,
+    "by": "merlinq",
+    "descendants": 67
+  }
+]

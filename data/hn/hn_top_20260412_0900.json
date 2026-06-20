@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47732020,
+    "title": "Small models also found the vulnerabilities that Mythos found",
+    "url": "https://aisle.com/blog/ai-cybersecurity-after-mythos-the-jagged-frontier",
+    "score": 800,
+    "by": "dominicq",
+    "descendants": 217
+  },
+  {
+    "id": 47733971,
+    "title": "Apple Silicon and Virtual Machines: Beating the 2 VM Limit (2023)",
+    "url": "https://khronokernel.com/macos/2023/08/08/AS-VM.html",
+    "score": 135,
+    "by": "krackers",
+    "descendants": 71
+  },
+  {
+    "id": 47733561,
+    "title": "447 TB/cm² at zero retention energy – atomic-scale memory on fluorographane",
+    "url": "https://zenodo.org/records/19513269",
+    "score": 130,
+    "by": "iliatoli",
+    "descendants": 65
+  },
+  {
+    "id": 47733217,
+    "title": "How We Broke Top AI Agent Benchmarks: And What Comes Next",
+    "url": "https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont/",
+    "score": 202,
+    "by": "Anon84",
+    "descendants": 57
+  },
+  {
+    "id": 47733521,
+    "title": "Dark Castle",
+    "url": "https://darkcastle.co.uk/",
+    "score": 109,
+    "by": "evo_9",
+    "descendants": 15
+  },
+  {
+    "id": 47672941,
+    "title": "Pijul a FOSS distributed version control system",
+    "url": "https://pijul.org/",
+    "score": 69,
+    "by": "kouosi",
+    "descendants": 11
+  },
+  {
+    "id": 47735101,
+    "title": "AI Job Loss Tracker",
+    "url": "https://jobloss.ai/",
+    "score": 19,
+    "by": "gnabgib",
+    "descendants": 15
+  },
+  {
+    "id": 47731506,
+    "title": "Advanced Mac Substitute is an API-level reimplementation of 1980s-era Mac OS",
+    "url": "https://www.v68k.org/advanced-mac-substitute/",
+    "score": 188,
+    "by": "zdw",
+    "descendants": 49
+  },
+  {
+    "id": 47732697,
+    "title": "How to build a `Git diff` driver",
+    "url": "https://www.jvt.me/posts/2026/04/11/how-git-diff-driver/",
+    "score": 73,
+    "by": "zdw",
+    "descendants": 4
+  },
+  {
+    "id": 47730194,
+    "title": "Cirrus Labs to join OpenAI",
+    "url": "https://cirruslabs.org/",
+    "score": 230,
+    "by": "seekdeep",
+    "descendants": 114
+  }
+]

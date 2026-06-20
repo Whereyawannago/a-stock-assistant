@@ -1,0 +1,38 @@
+{
+  "spot_sync": {
+    "success": false,
+    "time": 0,
+    "count": 0,
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "spot_ak": {
+    "success": false,
+    "time": 0,
+    "count": 0,
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "industry_sync": {
+    "success": false,
+    "time": 0,
+    "count": 0,
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "industry_ak": {
+    "success": false,
+    "time": 0,
+    "count": 0,
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "fundflow_sync": {
+    "success": false,
+    "time": 0,
+    "count": 0,
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  "fundflow_ak": {
+    "success": false,
+    "time": 0,
+    "count": 0,
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  }
+}

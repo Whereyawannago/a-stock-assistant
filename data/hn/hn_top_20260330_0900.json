@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47567969,
+    "title": "Claude Code runs Git reset –hard origin/main against project repo every 10 mins",
+    "url": "https://github.com/anthropics/claude-code/issues/40710",
+    "score": 139,
+    "by": "mthwsjc_",
+    "descendants": 59
+  },
+  {
+    "id": 47566865,
+    "title": "ChatGPT won't let you type until Cloudflare reads your React state",
+    "url": "https://www.buchodi.com/chatgpt-wont-let-you-type-until-cloudflare-reads-your-react-state-i-decrypted-the-program-that-does-it/",
+    "score": 307,
+    "by": "alberto-m",
+    "descendants": 231
+  },
+  {
+    "id": 47566442,
+    "title": "The Cognitive Dark Forest",
+    "url": "https://ryelang.org/blog/posts/cognitive-dark-forest/",
+    "score": 214,
+    "by": "kaycebasques",
+    "descendants": 105
+  },
+  {
+    "id": 47564421,
+    "title": "Voyager 1 runs on 69 KB of memory and an 8-track tape recorder",
+    "url": "https://techfixated.com/a-1977-time-capsule-voyager-1-runs-on-69-kb-of-memory-and-an-8-track-tape-recorder-4/",
+    "score": 383,
+    "by": "speckx",
+    "descendants": 153
+  },
+  {
+    "id": 47568080,
+    "title": "There is No Spoon. A software engineers primer for demystified ML",
+    "url": "https://github.com/dreddnafious/thereisnospoon",
+    "score": 34,
+    "by": "jmatthews",
+    "descendants": 10
+  },
+  {
+    "id": 47534812,
+    "title": "I'll buy your electronics to feed our robot",
+    "url": "https://www.dayworkx.com/",
+    "score": 47,
+    "by": "skholinn",
+    "descendants": 8
+  },
+  {
+    "id": 47545607,
+    "title": "15 Years of Forking",
+    "url": "https://www.waterfox.com/blog/15-years-of-forking/",
+    "score": 14,
+    "by": "MrAlex94",
+    "descendants": 0
+  },
+  {
+    "id": 47566653,
+    "title": "Midnight train from GA: A view of America from the tracks as airports struggle",
+    "url": "https://isp.netscape.com/news/story/0001/20260329/e4d8ea591b3b036142c2bf2dee7dff5a",
+    "score": 61,
+    "by": "walterbell",
+    "descendants": 55
+  },
+  {
+    "id": 47568028,
+    "title": "Coding Agents Could Make Free Software Matter Again",
+    "url": "https://www.gjlondon.com/blog/ai-agents-could-make-free-software-matter-again/",
+    "score": 94,
+    "by": "rogueleaderr",
+    "descendants": 83
+  },
+  {
+    "id": 47556290,
+    "title": "Pretext: TypeScript library for multiline text measurement and layout",
+    "url": "https://github.com/chenglou/pretext",
+    "score": 187,
+    "by": "emersonmacro",
+    "descendants": 31
+  }
+]

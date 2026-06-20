@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47745284,
+    "title": "Taking on CUDA with ROCm: 'One Step After Another'",
+    "url": "https://www.eetimes.com/taking-on-cuda-with-rocm-one-step-after-another/",
+    "score": 33,
+    "by": "mindcrime",
+    "descendants": 32
+  },
+  {
+    "id": 47738827,
+    "title": "Bring Back Idiomatic Design",
+    "url": "https://essays.johnloeber.com/p/4-bring-back-idiomatic-design",
+    "score": 446,
+    "by": "phil294",
+    "descendants": 224
+  },
+  {
+    "id": 47741701,
+    "title": "DIY Soft Drinks",
+    "url": "https://blinry.org/diy-soft-drinks/",
+    "score": 234,
+    "by": "_Microft",
+    "descendants": 54
+  },
+  {
+    "id": 47741527,
+    "title": "Ask HN: What Are You Working On? (April 2026)",
+    "url": "",
+    "score": 117,
+    "by": "david927",
+    "descendants": 313
+  },
+  {
+    "id": 47744540,
+    "title": "A Perfectable Programming Language",
+    "url": "https://alok.github.io/lean-pages/perfectable-lean/",
+    "score": 43,
+    "by": "yuppiemephisto",
+    "descendants": 6
+  },
+  {
+    "id": 47702887,
+    "title": "Most people can't juggle one ball",
+    "url": "https://www.lesswrong.com/posts/jTGbKKGqs5EdyYoRc/most-people-can-t-juggle-one-ball",
+    "score": 224,
+    "by": "surprisetalk",
+    "descendants": 78
+  },
+  {
+    "id": 47719490,
+    "title": "I gave every train in New York an instrument",
+    "url": "https://www.trainjazz.com/",
+    "score": 198,
+    "by": "joshuawolk",
+    "descendants": 37
+  },
+  {
+    "id": 47743730,
+    "title": "Google removes \"Doki Doki Literature Club\" from Google Play",
+    "url": "https://bsky.app/profile/serenityforge.com/post/3mj3r4nbiws2t",
+    "score": 275,
+    "by": "super256",
+    "descendants": 127
+  },
+  {
+    "id": 47739174,
+    "title": "Show HN: Oberon System 3 runs natively on Raspberry Pi 3 (with ready SD card)",
+    "url": "https://github.com/rochus-keller/OberonSystem3Native/releases",
+    "score": 162,
+    "by": "Rochus",
+    "descendants": 36
+  },
+  {
+    "id": 47743628,
+    "title": "The peril of laziness lost",
+    "url": "https://bcantrill.dtrace.org/2026/04/12/the-peril-of-laziness-lost/",
+    "score": 295,
+    "by": "gpm",
+    "descendants": 101
+  }
+]

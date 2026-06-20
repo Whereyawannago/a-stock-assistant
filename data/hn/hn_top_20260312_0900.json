@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47336989,
+    "title": "Temporal: A nine-year journey to fix time in JavaScript",
+    "url": "https://bloomberg.github.io/js-blog/post/temporal/",
+    "score": 498,
+    "by": "robpalmer",
+    "descendants": 168
+  },
+  {
+    "id": 47341645,
+    "title": "Many SWE-bench-Passing PRs would not be merged",
+    "url": "https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/",
+    "score": 112,
+    "by": "mustaphah",
+    "descendants": 23
+  },
+  {
+    "id": 47340079,
+    "title": "Don't post generated/AI-edited comments. HN is for conversation between humans.",
+    "url": "https://news.ycombinator.com/newsguidelines.html#generated",
+    "score": 2610,
+    "by": "usefulposter",
+    "descendants": 957
+  },
+  {
+    "id": 47331811,
+    "title": "Making WebAssembly a first-class language on the Web",
+    "url": "https://hacks.mozilla.org/2026/02/making-webassembly-a-first-class-language-on-the-web/",
+    "score": 383,
+    "by": "mikece",
+    "descendants": 144
+  },
+  {
+    "id": 47343927,
+    "title": "Show HN: A context-aware permission guard for Claude Code",
+    "url": "https://github.com/manuelschipper/nah/",
+    "score": 17,
+    "by": "schipperai",
+    "descendants": 12
+  },
+  {
+    "id": 47337607,
+    "title": "Show HN: I built a tool that watches webpages and exposes changes as RSS",
+    "url": "https://sitespy.app",
+    "score": 157,
+    "by": "vkuprin",
+    "descendants": 45
+  },
+  {
+    "id": 47339164,
+    "title": "I was interviewed by an AI bot for a job",
+    "url": "https://www.theverge.com/featured-video/892850/i-was-interviewed-by-an-ai-bot-for-a-job",
+    "score": 122,
+    "by": "speckx",
+    "descendants": 126
+  },
+  {
+    "id": 47343935,
+    "title": "Show HN: Autoresearch@home",
+    "url": "https://www.ensue-network.ai/autoresearch",
+    "score": 22,
+    "by": "austinbaggio",
+    "descendants": 9
+  },
+  {
+    "id": 47336476,
+    "title": "Google closes deal to acquire Wiz",
+    "url": "https://www.wiz.io/blog/google-closes-deal-to-acquire-wiz",
+    "score": 222,
+    "by": "aldarisbm",
+    "descendants": 148
+  },
+  {
+    "id": 47296461,
+    "title": "CNN Explainer – Learn Convolutional Neural Network in Your Browser (2020)",
+    "url": "https://poloclub.github.io/cnn-explainer/",
+    "score": 8,
+    "by": "vismit2000",
+    "descendants": 0
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47668727,
+    "title": "After 20 years I turned off Google Adsense for my websites",
+    "url": "https://blog.ericgoldman.org/archives/2025/06/after-20-years-i-turned-off-google-adsense-for-my-websites.htm",
+    "score": 71,
+    "by": "datadrivenangel",
+    "descendants": 30
+  },
+  {
+    "id": 47667717,
+    "title": "Anthropic expands partnership with Google and Broadcom for next-gen compute",
+    "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+    "score": 88,
+    "by": "l1n",
+    "descendants": 28
+  },
+  {
+    "id": 47666024,
+    "title": "Show HN: Ghost Pepper – Local hold-to-talk speech-to-text for macOS",
+    "url": "https://github.com/matthartman/ghost-pepper",
+    "score": 216,
+    "by": "MattHart88",
+    "descendants": 97
+  },
+  {
+    "id": 47659135,
+    "title": "Sam Altman may control our future – can he be trusted?",
+    "url": "https://www.newyorker.com/magazine/2026/04/13/sam-altman-may-control-our-future-can-he-be-trusted",
+    "score": 770,
+    "by": "adrianhon",
+    "descendants": 260
+  },
+  {
+    "id": 47663147,
+    "title": "Launch HN: Freestyle – Sandboxes for Coding Agents",
+    "url": "https://www.freestyle.sh/",
+    "score": 197,
+    "by": "benswerd",
+    "descendants": 114
+  },
+  {
+    "id": 47662234,
+    "title": "A cryptography engineer's perspective on quantum computing timelines",
+    "url": "https://words.filippo.io/crqc-timeline/",
+    "score": 313,
+    "by": "thadt",
+    "descendants": 130
+  },
+  {
+    "id": 47662945,
+    "title": "Show HN: GovAuctions lets you browse government auctions at once",
+    "url": "https://www.govauctions.app/",
+    "score": 204,
+    "by": "player_piano",
+    "descendants": 64
+  },
+  {
+    "id": 47627595,
+    "title": "Porting Go's strings package to C",
+    "url": "https://antonz.org/porting-go-strings/",
+    "score": 18,
+    "by": "ingve",
+    "descendants": 2
+  },
+  {
+    "id": 47667672,
+    "title": "Show HN: Hippo, biologically inspired memory for AI agents",
+    "url": "https://github.com/kitfunso/hippo-memory",
+    "score": 38,
+    "by": "kitfunso",
+    "descendants": 13
+  },
+  {
+    "id": 47660925,
+    "title": "Issue: Claude Code is unusable for complex engineering tasks with Feb updates",
+    "url": "https://github.com/anthropics/claude-code/issues/42796",
+    "score": 734,
+    "by": "StanAngeloff",
+    "descendants": 452
+  }
+]

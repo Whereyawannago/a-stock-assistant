@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47460525,
+    "title": "OpenCode – The open source AI coding agent",
+    "url": "https://opencode.ai/",
+    "score": 375,
+    "by": "rbanffy",
+    "descendants": 180
+  },
+  {
+    "id": 47459296,
+    "title": "Our commitment to Windows quality",
+    "url": "https://blogs.windows.com/windows-insider/2026/03/20/our-commitment-to-windows-quality/",
+    "score": 372,
+    "by": "hadrien01",
+    "descendants": 662
+  },
+  {
+    "id": 47461094,
+    "title": "We rewrote our Rust WASM Parser in TypeScript – and it got 3x Faster",
+    "url": "https://www.openui.com/blog/rust-wasm-parser",
+    "score": 83,
+    "by": "zahlekhan",
+    "descendants": 50
+  },
+  {
+    "id": 47461378,
+    "title": "Ghostling",
+    "url": "https://github.com/ghostty-org/ghostling",
+    "score": 59,
+    "by": "bjornroberg",
+    "descendants": 9
+  },
+  {
+    "id": 47462483,
+    "title": "Linux Applications Programming by Example: The Fundamental APIs (2nd Edition)",
+    "url": "https://github.com/arnoldrobbins/LinuxByExample-2e",
+    "score": 14,
+    "by": "teleforce",
+    "descendants": 1
+  },
+  {
+    "id": 47453942,
+    "title": "France's aircraft carrier located in real time by Le Monde through fitness app",
+    "url": "https://www.lemonde.fr/en/international/article/2026/03/20/stravaleaks-france-s-aircraft-carrier-located-in-real-time-by-le-monde-through-fitness-app_6751640_4.html",
+    "score": 460,
+    "by": "MrDresden",
+    "descendants": 384
+  },
+  {
+    "id": 47458595,
+    "title": "Attention Residuals",
+    "url": "https://github.com/MoonshotAI/Attention-Residuals",
+    "score": 114,
+    "by": "GaggiX",
+    "descendants": 19
+  },
+  {
+    "id": 47425257,
+    "title": "Lent and Lisp",
+    "url": "https://leancrew.com/all-this/2026/02/lent-and-lisp/",
+    "score": 8,
+    "by": "surprisetalk",
+    "descendants": 0
+  },
+  {
+    "id": 47438169,
+    "title": "An FAQ on Reinforcement Learning Environments",
+    "url": "https://epoch.ai/gradient-updates/state-of-rl-envs",
+    "score": 16,
+    "by": "dcre",
+    "descendants": 0
+  },
+  {
+    "id": 47416543,
+    "title": "The Los Angeles Aqueduct Is Wild",
+    "url": "https://practical.engineering/blog/2026/3/17/the-los-angeles-aqueduct-is-wild",
+    "score": 283,
+    "by": "michaefe",
+    "descendants": 160
+  }
+]

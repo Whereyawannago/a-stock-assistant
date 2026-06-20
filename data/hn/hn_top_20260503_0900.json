@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47989883,
+    "title": "VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage",
+    "url": "https://github.com/microsoft/vscode/pull/310226",
+    "score": 682,
+    "by": "indrora",
+    "descendants": 316
+  },
+  {
+    "id": 47990606,
+    "title": "Six Years Perfecting Maps on WatchOS",
+    "url": "https://www.david-smith.org/blog/2026/04/29/maps-on-watchos/",
+    "score": 146,
+    "by": "valzevul",
+    "descendants": 31
+  },
+  {
+    "id": 47990318,
+    "title": "This Month in Ladybird - April 2026",
+    "url": "https://ladybird.org/newsletter/2026-04-30/",
+    "score": 128,
+    "by": "richardboegli",
+    "descendants": 19
+  },
+  {
+    "id": 47988504,
+    "title": "Dav2d",
+    "url": "https://code.videolan.org/videolan/dav2d",
+    "score": 319,
+    "by": "dabinat",
+    "descendants": 103
+  },
+  {
+    "id": 47991802,
+    "title": "A Couple Million Lines of Haskell: Production Engineering at Mercury",
+    "url": "https://blog.haskell.org/a-couple-million-lines-of-haskell/",
+    "score": 13,
+    "by": "unignorant",
+    "descendants": 0
+  },
+  {
+    "id": 47990284,
+    "title": "Neanderthals ran 'fat factories' 125,000 years ago",
+    "url": "https://www.universiteitleiden.nl/en/news/2025/07/neanderthals-ran-fat-factories-125000-years-ago",
+    "score": 94,
+    "by": "andsoitis",
+    "descendants": 20
+  },
+  {
+    "id": 47988592,
+    "title": "Do_not_track",
+    "url": "https://donottrack.sh/",
+    "score": 185,
+    "by": "RubyGuy",
+    "descendants": 64
+  },
+  {
+    "id": 47990789,
+    "title": "Clojurists Together – Q2 2026 Open Source Funding Announcement",
+    "url": "https://www.clojuriststogether.org/news/q2-2026-funding-announcement/",
+    "score": 29,
+    "by": "dragandj",
+    "descendants": 5
+  },
+  {
+    "id": 47960015,
+    "title": "Inventions for battery reuse and recycling increase seven-fold in last decade",
+    "url": "https://www.epo.org/en/news-events/news/inventions-battery-reuse-and-recycling-increase-more-seven-fold-last-decade",
+    "score": 147,
+    "by": "JeanKage",
+    "descendants": 6
+  },
+  {
+    "id": 47991350,
+    "title": "Tesla owner won $10k in court for Tesla's FSD lies. Tesla is still fighting him",
+    "url": "https://electrek.co/2026/05/02/this-tesla-owner-won-10k-in-court-for-teslas-fsd-lies-tesla-is-still-fighting-him/",
+    "score": 99,
+    "by": "breve",
+    "descendants": 20
+  }
+]

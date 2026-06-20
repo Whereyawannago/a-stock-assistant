@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47470773,
+    "title": "Tinybox – Offline AI device 120B parameters",
+    "url": "https://tinygrad.org/#tinybox",
+    "score": 275,
+    "by": "albelfio",
+    "descendants": 160
+  },
+  {
+    "id": 47473086,
+    "title": "Profiling Hacker News users based on their comments",
+    "url": "https://simonwillison.net/2026/Mar/21/profiling-hacker-news-users/",
+    "score": 20,
+    "by": "simonw",
+    "descendants": 14
+  },
+  {
+    "id": 47471601,
+    "title": "Professional video editing, right in the browser with WebGPU and WASM",
+    "url": "https://tooscut.app/",
+    "score": 112,
+    "by": "mohebifar",
+    "descendants": 27
+  },
+  {
+    "id": 47467537,
+    "title": "Some things just take time",
+    "url": "https://lucumr.pocoo.org/2026/3/20/some-things-just-take-time/",
+    "score": 493,
+    "by": "vaylian",
+    "descendants": 169
+  },
+  {
+    "id": 47457570,
+    "title": "Boomloom: Think with your hands",
+    "url": "https://www.theboomloom.com",
+    "score": 34,
+    "by": "rasengan0",
+    "descendants": 2
+  },
+  {
+    "id": 47470991,
+    "title": "Do Not Turn Child Protection into Internet Access Control",
+    "url": "https://news.dyne.org/child-protection-is-not-access-control/",
+    "score": 441,
+    "by": "smartmic",
+    "descendants": 210
+  },
+  {
+    "id": 47428953,
+    "title": "Bayesian statistics for confused data scientists",
+    "url": "https://nchagnet.pages.dev/blog/bayesian-statistics-for-confused-data-scientists/",
+    "score": 38,
+    "by": "speckx",
+    "descendants": 4
+  },
+  {
+    "id": 47471943,
+    "title": "The Impact of AI on Game Dev Jobs. Open to Work Crisis",
+    "url": "https://darkounity.com/blog-post?id=the-impact-of-ai-on-game-dev-jobs-open-to-work-crisis--1774128585922",
+    "score": 29,
+    "by": "hacker_13",
+    "descendants": 6
+  },
+  {
+    "id": 47467567,
+    "title": "Grafeo – A fast, lean, embeddable graph database built in Rust",
+    "url": "https://grafeo.dev/",
+    "score": 183,
+    "by": "0x1997",
+    "descendants": 59
+  },
+  {
+    "id": 47450142,
+    "title": "Trivy ecosystem supply chain briefly compromised",
+    "url": "https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23",
+    "score": 10,
+    "by": "batch12",
+    "descendants": 3
+  }
+]

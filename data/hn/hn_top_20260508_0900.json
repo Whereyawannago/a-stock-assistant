@@ -1,0 +1,82 @@
+[
+  {
+    "id": 48055913,
+    "title": "Canvas (Instructure) LMS Down in Ongoing Ransomware Attack",
+    "url": "https://www.theverge.com/tech/926458/canvas-shinyhunters-breach",
+    "score": 152,
+    "by": "stefanpie",
+    "descendants": 25
+  },
+  {
+    "id": 48053623,
+    "title": "Dirtyfrag: Universal Linux LPE",
+    "url": "https://www.openwall.com/lists/oss-security/2026/05/07/8",
+    "score": 380,
+    "by": "flipped",
+    "descendants": 178
+  },
+  {
+    "id": 48056227,
+    "title": "Maybe you shouldn't install new software for a bit",
+    "url": "https://xeiaso.net/blog/2026/abstain-from-install/",
+    "score": 79,
+    "by": "psxuaw",
+    "descendants": 24
+  },
+  {
+    "id": 48049653,
+    "title": "The Burning Man MOOP Map",
+    "url": "https://www.not-ship.com/burning-man-moop/",
+    "score": 525,
+    "by": "speckx",
+    "descendants": 279
+  },
+  {
+    "id": 48051562,
+    "title": "Agents need control flow, not more prompts",
+    "url": "https://bsuh.bearblog.dev/agents-need-control-flow/",
+    "score": 309,
+    "by": "bsuh",
+    "descendants": 171
+  },
+  {
+    "id": 48054423,
+    "title": "Building for the Future",
+    "url": "https://blog.cloudflare.com/building-for-the-future/",
+    "score": 228,
+    "by": "PriorityLeft",
+    "descendants": 143
+  },
+  {
+    "id": 48052537,
+    "title": "Natural Language Autoencoders: Turning Claude's Thoughts into Text",
+    "url": "https://www.anthropic.com/research/natural-language-autoencoders",
+    "score": 182,
+    "by": "instagraham",
+    "descendants": 63
+  },
+  {
+    "id": 48056268,
+    "title": "Researchers discover advanced language processing in the unconscious human brain",
+    "url": "https://www.bcm.edu/news/researchers-discover-advanced-language-processing-in-the-unconscious-human-brain",
+    "score": 25,
+    "by": "hhs",
+    "descendants": 4
+  },
+  {
+    "id": 48056158,
+    "title": "Nonprofit hospitals spend billions on consultants with no clear effect",
+    "url": "https://www.uchicagomedicine.org/forefront/research-and-discoveries-articles/nonprofit-hospitals-spend-billions-on-management-consultants",
+    "score": 25,
+    "by": "hhs",
+    "descendants": 10
+  },
+  {
+    "id": 48050278,
+    "title": "AlphaEvolve: Gemini-powered coding agent scaling impact across fields",
+    "url": "https://deepmind.google/blog/alphaevolve-impact/",
+    "score": 239,
+    "by": "berlianta",
+    "descendants": 92
+  }
+]

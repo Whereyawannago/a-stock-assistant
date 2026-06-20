@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47586778,
+    "title": "The Claude Code Source Leak: fake tools, frustration regexes, undercover mode",
+    "url": "https://alex000kim.com/posts/2026-03-31-claude-code-source-leak/",
+    "score": 713,
+    "by": "alex000kim",
+    "descendants": 299
+  },
+  {
+    "id": 47593285,
+    "title": "Ministack (Replacement for LocalStack)",
+    "url": "https://ministack.org/",
+    "score": 124,
+    "by": "kerblang",
+    "descendants": 20
+  },
+  {
+    "id": 47593556,
+    "title": "A dot a day keeps the clutter away",
+    "url": "https://scottlawsonbc.com/post/dot-system",
+    "score": 111,
+    "by": "scottlawson",
+    "descendants": 35
+  },
+  {
+    "id": 47541733,
+    "title": "TinyLoRA – Learning to Reason in 13 Parameters",
+    "url": "https://arxiv.org/abs/2602.04118",
+    "score": 24,
+    "by": "sorenjan",
+    "descendants": 0
+  },
+  {
+    "id": 47592755,
+    "title": "OpenAI closes funding round at an $852B valuation",
+    "url": "https://www.cnbc.com/2026/03/31/openai-funding-round-ipo.html",
+    "score": 303,
+    "by": "surprisetalk",
+    "descendants": 272
+  },
+  {
+    "id": 47549128,
+    "title": "4D Doom",
+    "url": "https://github.com/danieldugas/HYPERHELL",
+    "score": 114,
+    "by": "chronolitus",
+    "descendants": 24
+  },
+  {
+    "id": 47593422,
+    "title": "Show HN: 1-Bit Bonsai, the First Commercially Viable 1-Bit LLMs",
+    "url": "https://prismml.com/",
+    "score": 68,
+    "by": "PrismML",
+    "descendants": 31
+  },
+  {
+    "id": 47587953,
+    "title": "Slop is not necessarily the future",
+    "url": "https://www.greptile.com/blog/ai-slopware-future",
+    "score": 170,
+    "by": "dakshgupta",
+    "descendants": 317
+  },
+  {
+    "id": 47589818,
+    "title": "Cohere Transcribe: Speech Recognition",
+    "url": "https://cohere.com/blog/transcribe",
+    "score": 153,
+    "by": "gmays",
+    "descendants": 49
+  },
+  {
+    "id": 47550433,
+    "title": "Teenage Engineering's PO-32 acoustic modem and synth implementation",
+    "url": "https://github.com/ericlewis/libpo32",
+    "score": 78,
+    "by": "ericlewis",
+    "descendants": 19
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47291292,
+    "title": "CasNum",
+    "url": "https://github.com/0x0mer/CasNum",
+    "score": 162,
+    "by": "aebtebeten",
+    "descendants": 23
+  },
+  {
+    "id": 47289311,
+    "title": "A decade of Docker containers",
+    "url": "https://cacm.acm.org/research/a-decade-of-docker-containers/",
+    "score": 221,
+    "by": "zacwest",
+    "descendants": 160
+  },
+  {
+    "id": 47271988,
+    "title": "Dumping Lego NXT firmware off of an existing brick (2025)",
+    "url": "https://arcanenibble.github.io/dumping-lego-nxt-firmware-off-of-an-existing-brick.html",
+    "score": 139,
+    "by": "theblazehen",
+    "descendants": 9
+  },
+  {
+    "id": 47291406,
+    "title": "Effort to prevent government officials from engaging in prediction markets",
+    "url": "https://www.merkley.senate.gov/merkley-klobuchar-launch-new-effort-to-ban-federal-elected-officials-profiting-from-prediction-markets/",
+    "score": 205,
+    "by": "stopbulying",
+    "descendants": 71
+  },
+  {
+    "id": 47291525,
+    "title": "The stagnancy of publishing and the disappearance of the midlist",
+    "url": "https://www.honest-broker.com/p/the-day-ny-publishing-lost-its-soul",
+    "score": 37,
+    "by": "wallflower",
+    "descendants": 23
+  },
+  {
+    "id": 47292841,
+    "title": "Ghostmd: Ghostty but for Markdown Notes",
+    "url": "https://mimoo.github.io/ghostmd/",
+    "score": 8,
+    "by": "baby",
+    "descendants": 5
+  },
+  {
+    "id": 47244099,
+    "title": "The influence of anxiety: Harold Bloom and literary inheritance",
+    "url": "https://thepointmag.com/examined-life/the-influence-of-anxiety/",
+    "score": 10,
+    "by": "apollinaire",
+    "descendants": 0
+  },
+  {
+    "id": 47286311,
+    "title": "Ki Editor - an editor that operates on the AST",
+    "url": "https://ki-editor.org/",
+    "score": 358,
+    "by": "ravenical",
+    "descendants": 130
+  },
+  {
+    "id": 47255869,
+    "title": "Package managers need to cool down",
+    "url": "https://nesbitt.io/2026/03/04/package-managers-need-to-cool-down.html",
+    "score": 40,
+    "by": "zdw",
+    "descendants": 32
+  },
+  {
+    "id": 47247644,
+    "title": "In 1985 Maxell built a bunch of life-size robots for its bad floppy ad",
+    "url": "https://buttondown.com/suchbadtechads/archive/maxell-life-size-robots/",
+    "score": 56,
+    "by": "rfarley04",
+    "descendants": 6
+  }
+]

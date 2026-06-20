@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47357042,
+    "title": "Shall I implement it? No",
+    "url": "https://gist.github.com/bretonium/291f4388e2de89a43b25c135b44e41f0",
+    "score": 723,
+    "by": "breton",
+    "descendants": 258
+  },
+  {
+    "id": 47350424,
+    "title": "Malus – Clean Room as a Service",
+    "url": "https://malus.sh",
+    "score": 1015,
+    "by": "microflash",
+    "descendants": 394
+  },
+  {
+    "id": 47354098,
+    "title": "Bubble Sorted Amen Break",
+    "url": "https://parametricavocado.itch.io/amen-sorting",
+    "score": 253,
+    "by": "eieio",
+    "descendants": 85
+  },
+  {
+    "id": 47353533,
+    "title": "Reversing memory loss via gut-brain communication",
+    "url": "https://med.stanford.edu/news/all-news/2026/03/gut-brain-cognitive-decline.html",
+    "score": 217,
+    "by": "mustaphah",
+    "descendants": 84
+  },
+  {
+    "id": 47351371,
+    "title": "ATMs didn't kill bank teller jobs, but the iPhone did",
+    "url": "https://davidoks.blog/p/why-the-atm-didnt-kill-bank-teller",
+    "score": 316,
+    "by": "colinprince",
+    "descendants": 365
+  },
+  {
+    "id": 47352459,
+    "title": "The Met releases high-def 3D scans of 140 famous art objects",
+    "url": "https://www.openculture.com/2026/03/the-met-releases-high-definition-3d-scans-of-140-famous-art-objects.html",
+    "score": 211,
+    "by": "coloneltcb",
+    "descendants": 43
+  },
+  {
+    "id": 47350407,
+    "title": "Document poisoning in RAG systems: How attackers corrupt AI's sources",
+    "url": "https://aminrj.com/posts/rag-document-poisoning/",
+    "score": 56,
+    "by": "aminerj",
+    "descendants": 24
+  },
+  {
+    "id": 47356968,
+    "title": "Innocent woman jailed after being misidentified using AI facial recognition",
+    "url": "https://www.grandforksherald.com/news/north-dakota/ai-error-jails-innocent-grandmother-for-months-in-north-dakota-fraud-case",
+    "score": 353,
+    "by": "rectang",
+    "descendants": 188
+  },
+  {
+    "id": 47359136,
+    "title": "Tennessee grandmother jailed after AI face recognition error links her to fraud",
+    "url": "https://www.theguardian.com/us-news/2026/mar/12/tennessee-grandmother-ai-fraud",
+    "score": 11,
+    "by": "danso",
+    "descendants": 0
+  },
+  {
+    "id": 47309940,
+    "title": "Understanding the Go Runtime: The Scheduler",
+    "url": "https://internals-for-interns.com/posts/go-runtime-scheduler/",
+    "score": 10,
+    "by": "valyala",
+    "descendants": 1
+  }
+]

@@ -36,6 +36,10 @@
     "feishu-calendar": {
       "version": "1.0.0",
       "installedAt": 1772250501959
+    },
+    "self-improving-agent": {
+      "version": "3.0.23",
+      "installedAt": 1780889565279
     }
   }
 }

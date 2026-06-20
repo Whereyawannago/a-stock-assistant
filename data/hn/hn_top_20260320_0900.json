@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47448524,
+    "title": "Claude Code: Channels",
+    "url": "https://code.claude.com/docs/en/channels",
+    "score": 58,
+    "by": "jasonjmcghee",
+    "descendants": 18
+  },
+  {
+    "id": 47448328,
+    "title": "Wayland set the Linux Desktop back by 10 years",
+    "url": "https://omar.yt/posts/wayland-set-the-linux-desktop-back-by-10-years",
+    "score": 49,
+    "by": "omarroth",
+    "descendants": 15
+  },
+  {
+    "id": 47438723,
+    "title": "Astral to Join OpenAI",
+    "url": "https://astral.sh/blog/openai",
+    "score": 1201,
+    "by": "ibraheemdev",
+    "descendants": 744
+  },
+  {
+    "id": 47445599,
+    "title": "Cockpit is a web-based graphical interface for servers",
+    "url": "https://github.com/cockpit-project/cockpit",
+    "score": 161,
+    "by": "modinfo",
+    "descendants": 96
+  },
+  {
+    "id": 47442690,
+    "title": "Google details new 24-hour process to sideload unverified Android apps",
+    "url": "https://arstechnica.com/gadgets/2026/03/google-details-new-24-hour-process-to-sideload-unverified-android-apps/",
+    "score": 465,
+    "by": "0xedb",
+    "descendants": 546
+  },
+  {
+    "id": 47416972,
+    "title": "How the Turner twins are mythbusting modern technical apparel",
+    "url": "https://www.carryology.com/insights/how-the-turner-twins-are-mythbusting-modern-gear/",
+    "score": 103,
+    "by": "greedo",
+    "descendants": 57
+  },
+  {
+    "id": 47447600,
+    "title": "Bombarding gamblers with offers greatly increases betting and gambling harm",
+    "url": "https://www.bristol.ac.uk/news/2026/march/bombarding-gamblers-with-offers-greatly-increases-betting-and-gambling-harm.html",
+    "score": 54,
+    "by": "hhs",
+    "descendants": 52
+  },
+  {
+    "id": 47406160,
+    "title": "Return of the Obra Dinn: spherical mapped dithering for a 1bpp first-person game",
+    "url": "https://forums.tigsource.com/index.php?topic=40832.msg1363742#msg1363742",
+    "score": 234,
+    "by": "PaulHoule",
+    "descendants": 34
+  },
+  {
+    "id": 47441546,
+    "title": "Show HN: Three new Kitten TTS models – smallest less than 25MB",
+    "url": "https://github.com/KittenML/KittenTTS",
+    "score": 307,
+    "by": "rohan_joshi",
+    "descendants": 104
+  },
+  {
+    "id": 47447690,
+    "title": "The Day I Discovered Type Design",
+    "url": "https://www.marksimonson.com/notebook/view/the-day-i-discovered-type-design/",
+    "score": 20,
+    "by": "ingve",
+    "descendants": 1
+  }
+]

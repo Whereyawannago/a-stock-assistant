@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47416736,
+    "title": "A Decade of Slug",
+    "url": "https://terathon.com/blog/decade-slug.html",
+    "score": 388,
+    "by": "mwkaufma",
+    "descendants": 33
+  },
+  {
+    "id": 47416486,
+    "title": "Python 3.15's JIT is now back on track",
+    "url": "https://fidget-spinner.github.io/posts/jit-on-track.html",
+    "score": 251,
+    "by": "guidoiaquinti",
+    "descendants": 91
+  },
+  {
+    "id": 47417804,
+    "title": "Get Shit Done: A Meta-Prompting, Context Engineering and Spec-Driven Dev System",
+    "url": "https://github.com/gsd-build/get-shit-done",
+    "score": 170,
+    "by": "stefankuehnel",
+    "descendants": 95
+  },
+  {
+    "id": 47413876,
+    "title": "Microsoft's 'unhackable' Xbox One has been hacked by 'Bliss'",
+    "url": "https://www.tomshardware.com/video-games/console-gaming/microsofts-unhackable-xbox-one-has-been-hacked-by-bliss-the-2013-console-finally-fell-to-voltage-glitching-allowing-the-loading-of-unsigned-code-at-every-level",
+    "score": 505,
+    "by": "crtasm",
+    "descendants": 199
+  },
+  {
+    "id": 47418295,
+    "title": "Mistral AI Releases Forge",
+    "url": "https://mistral.ai/news/forge",
+    "score": 99,
+    "by": "pember",
+    "descendants": 3
+  },
+  {
+    "id": 47412569,
+    "title": "Show HN: Sub-millisecond VM sandboxes using CoW memory forking",
+    "url": "https://github.com/adammiribyan/zeroboot",
+    "score": 14,
+    "by": "adammiribyan",
+    "descendants": 1
+  },
+  {
+    "id": 47410542,
+    "title": "Kagi Small Web",
+    "url": "https://kagi.com/smallweb/",
+    "score": 700,
+    "by": "trueduke",
+    "descendants": 192
+  },
+  {
+    "id": 47368425,
+    "title": "It Took Me 30 Years to Solve This VFX Problem – Green Screen Problem [video]",
+    "url": "https://www.youtube.com/watch?v=3Ploi723hg4",
+    "score": 156,
+    "by": "yincrash",
+    "descendants": 71
+  },
+  {
+    "id": 47417335,
+    "title": "Launch HN: Kita (YC W26) – Automate credit review in emerging markets",
+    "url": "",
+    "score": 24,
+    "by": "rheamalhotra1",
+    "descendants": 3
+  },
+  {
+    "id": 47371404,
+    "title": "Electron microscopy shows 'mouse bite' defects in semiconductors",
+    "url": "https://news.cornell.edu/stories/2026/03/electron-microscopy-shows-mouse-bite-defects-semiconductors",
+    "score": 9,
+    "by": "hhs",
+    "descendants": 0
+  }
+]

@@ -13,9 +13,9 @@ from datetime import datetime
 # 添加项目路径
 sys.path.insert(0, str(Path(__file__).parent))
 
-# 使用腾讯财经修复版本 v3
-from scripts.fetch_blocks_v3 import fetch_industry_blocks, save_blocks
-from scripts.fetch_stocks_v2 import fetch_stocks_in_blocks
+# 使用 AkShare 数据源
+from scripts.fetch_blocks_akshare import fetch_industry_blocks, save_blocks
+from scripts.fetch_stocks_akshare import fetch_stocks_in_blocks
 from scripts.analyze import analyze_blocks, select_stocks
 from scripts.report import generate_report, send_feishu_push
 from scripts.save_history import save_daily_report
@@ -49,9 +49,16 @@ def main():
         logger.info("步骤 1: 获取板块数据...")
         blocks_data = fetch_industry_blocks()
         if not blocks_data:
-            logger.error("获取板块数据失败")
-            return False
-        logger.info(f"获取到 {len(blocks_data)} 个板块数据")
+            logger.warning("AkShare 获取失败，尝试使用缓存数据...")
+            # 降级：使用缓存数据
+            from scripts.fetch_blocks_cache import load_cached_blocks
+            blocks_data = load_cached_blocks()
+            if not blocks_data:
+                logger.error("获取板块数据失败（AkShare 和缓存都失败）")
+                return False
+            logger.info(f"使用缓存数据：{len(blocks_data)} 个板块")
+        else:
+            logger.info(f"获取到 {len(blocks_data)} 个板块数据")
         
         # 步骤 2: 分析板块
         logger.info("步骤 2: 分析板块...")

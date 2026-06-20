@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47324054,
+    "title": "Tony Hoare has died",
+    "url": "https://blog.computationalcomplexity.org/2026/03/tony-hoare-1934-2026.html",
+    "score": 1449,
+    "by": "speckx",
+    "descendants": 196
+  },
+  {
+    "id": 47329605,
+    "title": "U+237C ⍼ Is Azimuth",
+    "url": "https://ionathan.ch/2026/02/16/angzarr.html",
+    "score": 103,
+    "by": "cokernel_hacker",
+    "descendants": 9
+  },
+  {
+    "id": 47329557,
+    "title": "Cloudflare Crawl Endpoint",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-03-10-br-crawl-endpoint/",
+    "score": 92,
+    "by": "jeffpalmer",
+    "descendants": 45
+  },
+  {
+    "id": 47327559,
+    "title": "Agents that run while I sleep",
+    "url": "https://www.claudecodecamp.com/p/i-m-building-agents-that-run-while-i-sleep",
+    "score": 209,
+    "by": "aray07",
+    "descendants": 156
+  },
+  {
+    "id": 47320600,
+    "title": "Yann LeCun raises $1B to build AI that understands the physical world",
+    "url": "https://www.wired.com/story/yann-lecun-raises-dollar1-billion-to-build-ai-that-understands-the-physical-world/",
+    "score": 314,
+    "by": "helloplanets",
+    "descendants": 318
+  },
+  {
+    "id": 47318797,
+    "title": "SSH Secret Menu",
+    "url": "https://twitter.com/rebane2001/status/2031037389347406054",
+    "score": 24,
+    "by": "piccirello",
+    "descendants": 13
+  },
+  {
+    "id": 47326101,
+    "title": "Launch HN: RunAnywhere (YC W26) – Faster AI Inference on Apple Silicon",
+    "url": "https://github.com/RunanywhereAI/rcli",
+    "score": 176,
+    "by": "sanchitmonga22",
+    "descendants": 82
+  },
+  {
+    "id": 47329608,
+    "title": "Universal vaccine against respiratory infections and allergens",
+    "url": "https://med.stanford.edu/news/all-news/2026/02/universal-vaccine.html",
+    "score": 79,
+    "by": "phony-account",
+    "descendants": 17
+  },
+  {
+    "id": 47324087,
+    "title": "Debian decides not to decide on AI-generated contributions",
+    "url": "https://lwn.net/SubscriberLink/1061544/125f911834966dd0/",
+    "score": 269,
+    "by": "jwilk",
+    "descendants": 210
+  },
+  {
+    "id": 47328214,
+    "title": "RISC-V Is Sloooow",
+    "url": "https://marcin.juszkiewicz.com.pl/2026/03/10/risc-v-is-sloooow/",
+    "score": 156,
+    "by": "todsacerdoti",
+    "descendants": 138
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47806725,
+    "title": "Claude Design",
+    "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+    "score": 817,
+    "by": "meetpateltech",
+    "descendants": 548
+  },
+  {
+    "id": 47810872,
+    "title": "A simplified model of Fil-C",
+    "url": "https://www.corsix.org/content/simplified-model-of-fil-c",
+    "score": 99,
+    "by": "aw1621107",
+    "descendants": 50
+  },
+  {
+    "id": 47808913,
+    "title": "All 12 moonwalkers had \"lunar hay fever\" from dust smelling like gunpowder (2018)",
+    "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/The_toxic_side_of_the_Moon",
+    "score": 218,
+    "by": "cybermango",
+    "descendants": 124
+  },
+  {
+    "id": 47811283,
+    "title": "Landmark ancient-genome study shows surprise acceleration of human evolution",
+    "url": "https://www.nature.com/articles/d41586-026-01204-5",
+    "score": 42,
+    "by": "unsuspecting",
+    "descendants": 19
+  },
+  {
+    "id": 47807006,
+    "title": "Measuring Claude 4.7's tokenizer costs",
+    "url": "https://www.claudecodecamp.com/p/i-measured-claude-4-7-s-new-tokenizer-here-s-what-it-costs-you",
+    "score": 534,
+    "by": "aray07",
+    "descendants": 364
+  },
+  {
+    "id": 47783350,
+    "title": "Coq theorem prover is now called Rocq",
+    "url": "https://rocq-prover.org/about",
+    "score": 18,
+    "by": "rwmj",
+    "descendants": 11
+  },
+  {
+    "id": 47804965,
+    "title": "Isaac Asimov: The Last Question (1956)",
+    "url": "https://hex.ooo/library/last_question.html",
+    "score": 612,
+    "by": "ColinWright",
+    "descendants": 247
+  },
+  {
+    "id": 47808268,
+    "title": "Show HN: Smol machines – subsecond coldstart, portable virtual machines",
+    "url": "https://github.com/smol-machines/smolvm",
+    "score": 209,
+    "by": "binsquare",
+    "descendants": 88
+  },
+  {
+    "id": 47807209,
+    "title": "NASA Force",
+    "url": "https://nasaforce.gov/",
+    "score": 218,
+    "by": "LorenDB",
+    "descendants": 234
+  },
+  {
+    "id": 47778922,
+    "title": "Are the costs of AI agents also rising exponentially? (2025)",
+    "url": "https://www.tobyord.com/writing/hourly-costs-for-ai-agents",
+    "score": 81,
+    "by": "louiereederson",
+    "descendants": 8
+  }
+]

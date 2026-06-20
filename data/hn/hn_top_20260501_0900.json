@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47967786,
+    "title": "Rivian allows you to disable all internet connectivity",
+    "url": "https://rivian.com/support/article/can-i-disable-all-data-collection-from-my-vehicle",
+    "score": 443,
+    "by": "Cider9986",
+    "descendants": 171
+  },
+  {
+    "id": 47965060,
+    "title": "How Mark Klein told the EFF about Room 641A [book excerpt]",
+    "url": "https://thereader.mitpress.mit.edu/the-whistleblower-who-uncovered-the-nsas-big-brother-machine/",
+    "score": 409,
+    "by": "the-mitr",
+    "descendants": 120
+  },
+  {
+    "id": 47951295,
+    "title": "Opus 4.7 knows the real Kelsey",
+    "url": "https://www.theargumentmag.com/p/i-can-never-talk-to-an-ai-anonymously",
+    "score": 129,
+    "by": "ilamont",
+    "descendants": 65
+  },
+  {
+    "id": 47965108,
+    "title": "CopyFail was not disclosed to distro developers?",
+    "url": "https://www.openwall.com/lists/oss-security/2026/04/30/10",
+    "score": 354,
+    "by": "ori_b",
+    "descendants": 285
+  },
+  {
+    "id": 47964617,
+    "title": "Shai-Hulud Themed Malware Found in the PyTorch Lightning AI Training Library",
+    "url": "https://semgrep.dev/blog/2026/malicious-dependency-in-pytorch-lightning-used-for-ai-training/",
+    "score": 319,
+    "by": "j12y",
+    "descendants": 104
+  },
+  {
+    "id": 47965503,
+    "title": "I built a Game Boy emulator in F#",
+    "url": "https://nickkossolapov.github.io/fame-boy/building-a-game-boy-emulator-in-fsharp/",
+    "score": 203,
+    "by": "elvis70",
+    "descendants": 47
+  },
+  {
+    "id": 47963204,
+    "title": "Claude Code refuses requests or charges extra if your commits mention \"OpenClaw\"",
+    "url": "https://twitter.com/theo/status/2049645973350363168",
+    "score": 931,
+    "by": "elmean",
+    "descendants": 527
+  },
+  {
+    "id": 47968982,
+    "title": "Snowball Earth may hide a far stranger climate cycle than anyone expected",
+    "url": "https://sciencex.com/news/2026-04-snowball-earth-stranger-climate.html",
+    "score": 32,
+    "by": "wglb",
+    "descendants": 4
+  },
+  {
+    "id": 47962548,
+    "title": "How an oil refinery works",
+    "url": "https://www.construction-physics.com/p/how-an-oil-refinery-works",
+    "score": 310,
+    "by": "chmaynard",
+    "descendants": 93
+  },
+  {
+    "id": 47937814,
+    "title": "Reverse Engineering SimTower",
+    "url": "https://phulin.me/blog/simtower",
+    "score": 102,
+    "by": "patrickhulin",
+    "descendants": 15
+  }
+]

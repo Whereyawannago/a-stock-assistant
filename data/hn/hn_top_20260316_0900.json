@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47392084,
+    "title": "Canada's bill C-22 mandates mass metadata surveillance of Canadians",
+    "url": "https://www.michaelgeist.ca/2026/03/a-tale-of-two-bills-lawful-access-returns-with-changes-to-warrantless-access-but-dangerous-backdoor-surveillance-risks-remains/",
+    "score": 250,
+    "by": "opengrass",
+    "descendants": 70
+  },
+  {
+    "id": 47390817,
+    "title": "Chrome DevTools MCP",
+    "url": "https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session",
+    "score": 303,
+    "by": "xnx",
+    "descendants": 136
+  },
+  {
+    "id": 47390945,
+    "title": "The 49MB web page",
+    "url": "https://thatshubham.com/blog/news-audit",
+    "score": 271,
+    "by": "kermatt",
+    "descendants": 149
+  },
+  {
+    "id": 47393619,
+    "title": "Cannabinoids remove plaque-forming Alzheimer's proteins from brain cells",
+    "url": "https://www.salk.edu/news-release/cannabinoids-remove-plaque-forming-alzheimers-proteins-from-brain-cells/",
+    "score": 20,
+    "by": "anjel",
+    "descendants": 5
+  },
+  {
+    "id": 47388676,
+    "title": "LLM Architecture Gallery",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/",
+    "score": 216,
+    "by": "tzury",
+    "descendants": 16
+  },
+  {
+    "id": 47339463,
+    "title": "//go:fix inline and the source-level inliner",
+    "url": "https://go.dev/blog/inliner",
+    "score": 106,
+    "by": "commotionfever",
+    "descendants": 41
+  },
+  {
+    "id": 47388137,
+    "title": "Separating the Wayland compositor and window manager",
+    "url": "https://isaacfreund.com/blog/river-window-management/",
+    "score": 212,
+    "by": "dpassens",
+    "descendants": 90
+  },
+  {
+    "id": 47350763,
+    "title": "Bandit: A 32bit baremetal computer that runs Color Forth [video]",
+    "url": "https://www.youtube.com/watch?v=HK0uAKkt0AE",
+    "score": 12,
+    "by": "surprisetalk",
+    "descendants": 1
+  },
+  {
+    "id": 47393388,
+    "title": "The Linux Programming Interface as a university course text",
+    "url": "https://man7.org/tlpi/academic/index.html",
+    "score": 6,
+    "by": "teleforce",
+    "descendants": 0
+  },
+  {
+    "id": 47392547,
+    "title": "A new Bigfoot documentary helps explain our conspiracy-minded era",
+    "url": "https://www.msn.com/en-us/news/us/a-new-bigfoot-documentary-helps-explain-our-conspiracy-minded-era/ar-AA1Yv6px",
+    "score": 28,
+    "by": "zdw",
+    "descendants": 5
+  }
+]

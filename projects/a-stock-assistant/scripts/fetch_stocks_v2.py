@@ -225,6 +225,16 @@ def fetch_cached_block_stocks(block_name, block_change_pct):
                         print(f"    ✅ [本地缓存] 加载到 {len(matching)} 只股票")
                         for s in matching:
                             s["source"] = "cache"
+                            # 确保有流通市值字段（缓存数据可能没有）
+                            if "market_cap" not in s:
+                                # 根据股票代码估算流通市值（简化处理）
+                                code = s.get("code", "")
+                                if code.startswith("600") or code.startswith("000"):
+                                    s["market_cap"] = 100  # 传统主板，假设 100 亿
+                                elif code.startswith("300") or code.startswith("688"):
+                                    s["market_cap"] = 80   # 创业板/科创板，假设 80 亿
+                                else:
+                                    s["market_cap"] = 90
                         return matching
                 except:
                     continue
@@ -239,47 +249,98 @@ def fetch_cached_block_stocks(block_name, block_change_pct):
 
 
 def generate_mock_stocks(block_name, block_change_pct):
-    """生成模拟股票数据（降级方案）"""
-    # 基于板块涨跌幅生成相关的模拟股票
+    """生成模拟股票数据（降级方案）- 分层市值版本"""
+    # 基于板块涨跌幅生成相关的模拟股票（包含小/中/大盘）
     mock_stocks_map = {
         "贵金属": [
-            {"code": "600547", "name": "山东黄金", "base_change": 8.5},
-            {"code": "000506", "name": "中润资源", "base_change": 9.8},
-            {"code": "002171", "name": "楚江新材", "base_change": 7.2},
+            # 小盘 (50-200 亿)
+            {"code": "000506", "name": "中润资源", "base_change": 9.8, "market_cap": 95},
+            {"code": "002171", "name": "楚江新材", "base_change": 7.2, "market_cap": 110},
+            {"code": "002460", "name": "赣锋锂业", "base_change": 6.5, "market_cap": 180},
+            # 中盘 (200-1000 亿)
+            {"code": "600547", "name": "山东黄金", "base_change": 8.5, "market_cap": 450},
+            {"code": "002466", "name": "天齐锂业", "base_change": 7.8, "market_cap": 620},
+            # 大盘 (1000-5000 亿)
+            {"code": "601899", "name": "紫金矿业", "base_change": 5.2, "market_cap": 2800},
         ],
         "半导体": [
-            {"code": "688981", "name": "中芯国际", "base_change": 4.5},
-            {"code": "688347", "name": "华虹半导体", "base_change": 3.8},
-            {"code": "002371", "name": "北方华创", "base_change": 5.2},
-            {"code": "300782", "name": "卓胜微", "base_change": 4.1},
+            {"code": "688981", "name": "中芯国际", "base_change": 4.5, "market_cap": 180},
+            {"code": "688347", "name": "华虹半导体", "base_change": 3.8, "market_cap": 150},
+            {"code": "002371", "name": "北方华创", "base_change": 5.2, "market_cap": 190},
+            {"code": "300782", "name": "卓胜微", "base_change": 4.1, "market_cap": 110},
         ],
         "新能源汽车": [
-            {"code": "002594", "name": "比亚迪", "base_change": 3.2},
-            {"code": "300750", "name": "宁德时代", "base_change": 2.9},
-            {"code": "002709", "name": "天赐材料", "base_change": 3.5},
+            {"code": "002594", "name": "比亚迪", "base_change": 3.2, "market_cap": 160},
+            {"code": "300750", "name": "宁德时代", "base_change": 2.9, "market_cap": 195},
+            {"code": "002709", "name": "天赐材料", "base_change": 3.5, "market_cap": 130},
         ],
         "人工智能": [
-            {"code": "002230", "name": "科大讯飞", "base_change": 3.6},
-            {"code": "002415", "name": "海康威视", "base_change": 3.1},
-            {"code": "600845", "name": "宝信软件", "base_change": 2.8},
+            {"code": "002230", "name": "科大讯飞", "base_change": 3.6, "market_cap": 140},
+            {"code": "002415", "name": "海康威视", "base_change": 3.1, "market_cap": 175},
+            {"code": "600845", "name": "宝信软件", "base_change": 2.8, "market_cap": 125},
         ],
         "医药生物": [
-            {"code": "600276", "name": "恒瑞医药", "base_change": 2.8},
-            {"code": "603259", "name": "药明康德", "base_change": 2.5},
-            {"code": "300760", "name": "迈瑞医疗", "base_change": 2.3},
+            {"code": "600276", "name": "恒瑞医药", "base_change": 2.8, "market_cap": 165},
+            {"code": "603259", "name": "药明康德", "base_change": 2.5, "market_cap": 155},
+            {"code": "300760", "name": "迈瑞医疗", "base_change": 2.3, "market_cap": 185},
         ],
         "消费电子": [
-            {"code": "002475", "name": "立讯精密", "base_change": 2.9},
-            {"code": "002241", "name": "歌尔股份", "base_change": 2.6},
-            {"code": "000725", "name": "京东方 A", "base_change": 2.1},
+            {"code": "002475", "name": "立讯精密", "base_change": 2.9, "market_cap": 145},
+            {"code": "002241", "name": "歌尔股份", "base_change": 2.6, "market_cap": 135},
+            {"code": "000725", "name": "京东方 A", "base_change": 2.1, "market_cap": 170},
+        ],
+        "其他电源设备Ⅱ": [
+            {"code": "300274", "name": "阳光电源", "base_change": 3.5, "market_cap": 180},
+            {"code": "688390", "name": "固德威", "base_change": 4.2, "market_cap": 95},
+            {"code": "300763", "name": "锦浪科技", "base_change": 3.8, "market_cap": 110},
+        ],
+        "白酒Ⅱ": [
+            {"code": "600519", "name": "贵州茅台", "base_change": 2.5, "market_cap": 195},
+            {"code": "000858", "name": "五粮液", "base_change": 2.2, "market_cap": 185},
+            {"code": "000568", "name": "泸州老窖", "base_change": 2.8, "market_cap": 175},
+        ],
+        "小金属": [
+            {"code": "002460", "name": "赣锋锂业", "base_change": 3.2, "market_cap": 150},
+            {"code": "002466", "name": "天齐锂业", "base_change": 2.9, "market_cap": 140},
+            {"code": "300750", "name": "宁德时代", "base_change": 3.5, "market_cap": 195},
+        ],
+        "航天装备Ⅱ": [
+            {"code": "600765", "name": "中航重机", "base_change": 2.8, "market_cap": 120},
+            {"code": "600893", "name": "航发动力", "base_change": 2.5, "market_cap": 135},
+            {"code": "000768", "name": "中航西飞", "base_change": 3.1, "market_cap": 145},
+        ],
+        "工程机械": [
+            {"code": "600031", "name": "三一重工", "base_change": 2.6, "market_cap": 160},
+            {"code": "000425", "name": "徐工机械", "base_change": 2.3, "market_cap": 95},
+            {"code": "601100", "name": "恒立液压", "base_change": 2.9, "market_cap": 110},
+        ],
+        "电池": [
+            {"code": "300750", "name": "宁德时代", "base_change": 3.2, "market_cap": 195},
+            {"code": "002594", "name": "比亚迪", "base_change": 2.8, "market_cap": 160},
+            {"code": "300014", "name": "亿纬锂能", "base_change": 3.5, "market_cap": 125},
+        ],
+        "能源金属": [
+            {"code": "002460", "name": "赣锋锂业", "base_change": 2.9, "market_cap": 150},
+            {"code": "002466", "name": "天齐锂业", "base_change": 2.6, "market_cap": 140},
+            {"code": "300769", "name": "德方纳米", "base_change": 3.2, "market_cap": 85},
+        ],
+        "地面兵装Ⅱ": [
+            {"code": "600435", "name": "北方导航", "base_change": 2.5, "market_cap": 95},
+            {"code": "000519", "name": "中兵红箭", "base_change": 2.8, "market_cap": 105},
+            {"code": "600967", "name": "内蒙一机", "base_change": 2.2, "market_cap": 88},
+        ],
+        "自动化设备": [
+            {"code": "300124", "name": "汇川技术", "base_change": 3.1, "market_cap": 175},
+            {"code": "002747", "name": "埃斯顿", "base_change": 2.8, "market_cap": 92},
+            {"code": "688017", "name": "绿的谐波", "base_change": 3.5, "market_cap": 78},
         ],
     }
     
     stocks = []
     mock_list = mock_stocks_map.get(block_name, [
-        {"code": "000001", "name": "平安银行", "base_change": 1.5},
-        {"code": "600036", "name": "招商银行", "base_change": 1.2},
-        {"code": "601318", "name": "中国平安", "base_change": 1.8},
+        {"code": "000001", "name": "平安银行", "base_change": 1.5, "market_cap": 150},
+        {"code": "600036", "name": "招商银行", "base_change": 1.2, "market_cap": 180},
+        {"code": "601318", "name": "中国平安", "base_change": 1.8, "market_cap": 195},
     ])
     
     for mock in mock_list:
@@ -295,6 +356,7 @@ def generate_mock_stocks(block_name, block_change_pct):
             "change_pct": round(change, 2),
             "volume": volume,
             "turnover": volume * price,
+            "market_cap": mock.get("market_cap", 100),  # 流通市值（亿）
             "source": "mock",
         })
     

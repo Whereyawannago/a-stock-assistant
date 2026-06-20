@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47979583,
+    "title": "Ti-84 Evo",
+    "url": "https://education.ti.com/en/products/calculators/graphing-calculators/ti-84-evo",
+    "score": 257,
+    "by": "thatxliner",
+    "descendants": 256
+  },
+  {
+    "id": 47977748,
+    "title": "New research suggests people can communicate and practice skills while dreaming",
+    "url": "https://www.newyorker.com/culture/annals-of-inquiry/its-possible-to-learn-in-our-sleep-should-we",
+    "score": 220,
+    "by": "XzetaU8",
+    "descendants": 119
+  },
+  {
+    "id": 47950070,
+    "title": "The smelly baby problem",
+    "url": "https://www.worksinprogress.news/p/how-disposable-diapers-conquered",
+    "score": 83,
+    "by": "dionysou",
+    "descendants": 32
+  },
+  {
+    "id": 47981961,
+    "title": "What did you love about VB6?",
+    "url": "https://evilgeniuslabs.ca/blog/vb6-modern-dotnet-question",
+    "score": 18,
+    "by": "andsoitis",
+    "descendants": 12
+  },
+  {
+    "id": 47954394,
+    "title": "Artemis II Photo Timeline",
+    "url": "https://artemistimeline.com/#artemis-ii-walkout-nhq202604010003",
+    "score": 26,
+    "by": "geerlingguy",
+    "descendants": 3
+  },
+  {
+    "id": 47955789,
+    "title": "Eka’s robotic claw feels like we're approaching a ChatGPT moment",
+    "url": "https://www.wired.com/story/when-robots-have-their-chatgpt-moment-remember-these-pincers/",
+    "score": 83,
+    "by": "zdw",
+    "descendants": 98
+  },
+  {
+    "id": 47975571,
+    "title": "Ask HN: Who is hiring? (May 2026)",
+    "url": "",
+    "score": 223,
+    "by": "whoishiring",
+    "descendants": 244
+  },
+  {
+    "id": 47978834,
+    "title": "Lib0xc: A set of C standard library-adjacent APIs for safer systems programming",
+    "url": "https://github.com/microsoft/lib0xc",
+    "score": 61,
+    "by": "wooster",
+    "descendants": 19
+  },
+  {
+    "id": 47979190,
+    "title": "Whimsical Animations Course Open House",
+    "url": "https://courses.joshwcomeau.com/wham/open-house/00-introduction",
+    "score": 60,
+    "by": "SpyCoder77",
+    "descendants": 9
+  },
+  {
+    "id": 47975592,
+    "title": "Whohas – Command-line utility for cross-distro, cross-repository package search",
+    "url": "https://github.com/whohas/whohas",
+    "score": 122,
+    "by": "peter_d_sherman",
+    "descendants": 27
+  }
+]

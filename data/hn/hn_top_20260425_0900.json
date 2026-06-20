@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47892074,
+    "title": "Google plans to invest up to $40B in Anthropic",
+    "url": "https://www.bloomberg.com/news/articles/2026-04-24/google-plans-to-invest-up-to-40-billion-in-anthropic",
+    "score": 291,
+    "by": "elffjs",
+    "descendants": 361
+  },
+  {
+    "id": 47894747,
+    "title": "My audio interface has SSH enabled by default",
+    "url": "https://hhh.hn/rodecaster-duo-fw/",
+    "score": 148,
+    "by": "hhh",
+    "descendants": 35
+  },
+  {
+    "id": 47864056,
+    "title": "Iliad fragment found in Roman-era mummy",
+    "url": "https://www.thehistoryblog.com/archives/75877",
+    "score": 87,
+    "by": "wise_blood",
+    "descendants": 23
+  },
+  {
+    "id": 47890799,
+    "title": "Sabotaging projects by overthinking, scope creep, and structural diffing",
+    "url": "https://kevinlynagh.com/newsletter/2026_04_overthinking/",
+    "score": 348,
+    "by": "alcazar",
+    "descendants": 88
+  },
+  {
+    "id": 47894435,
+    "title": "The Classic American Diner",
+    "url": "https://blogs.loc.gov/picturethis/2026/04/the-classic-american-diner/",
+    "score": 145,
+    "by": "NaOH",
+    "descendants": 88
+  },
+  {
+    "id": 47895765,
+    "title": "Google Flow Music",
+    "url": "https://www.flowmusic.app/",
+    "score": 84,
+    "by": "hmokiguess",
+    "descendants": 52
+  },
+  {
+    "id": 47893779,
+    "title": "There Will Be a Scientific Theory of Deep Learning",
+    "url": "https://arxiv.org/abs/2604.21691",
+    "score": 119,
+    "by": "jamie-simon",
+    "descendants": 43
+  },
+  {
+    "id": 47851613,
+    "title": "Work with the garage door up (2024)",
+    "url": "https://notes.andymatuschak.org/Work_with_the_garage_door_up",
+    "score": 109,
+    "by": "jxmorris12",
+    "descendants": 85
+  },
+  {
+    "id": 47896670,
+    "title": "FusionCore: ROS 2 sensor fusion (IMU and GPS and encoders)",
+    "url": "https://github.com/manankharwar/fusioncore",
+    "score": 12,
+    "by": "kharwarm",
+    "descendants": 3
+  },
+  {
+    "id": 47896163,
+    "title": "Show HN: I've built a nice home server OS",
+    "url": "https://lightwhale.asklandd.dk/",
+    "score": 48,
+    "by": "Zta77",
+    "descendants": 25
+  }
+]

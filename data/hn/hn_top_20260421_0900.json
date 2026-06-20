@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47840219,
+    "title": "John Ternus to become Apple CEO",
+    "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+    "score": 1096,
+    "by": "schappim",
+    "descendants": 565
+  },
+  {
+    "id": 47841129,
+    "title": "Jujutsu megamerges for fun and profit",
+    "url": "https://isaaccorbrey.com/notes/jujutsu-megamerges-for-fun-and-profit",
+    "score": 111,
+    "by": "icorbrey",
+    "descendants": 24
+  },
+  {
+    "id": 47834565,
+    "title": "Qwen3.6-Max-Preview: Smarter, Sharper, Still Evolving",
+    "url": "https://qwen.ai/blog?id=qwen3.6-max-preview",
+    "score": 520,
+    "by": "mfiguiere",
+    "descendants": 273
+  },
+  {
+    "id": 47839645,
+    "title": "Soul Player C64 – A real transformer running on a 1 MHz Commodore 64",
+    "url": "https://github.com/gizmo64k/soulplayer-c64",
+    "score": 67,
+    "by": "adunk",
+    "descendants": 16
+  },
+  {
+    "id": 47838703,
+    "title": "Kimi vendor verifier – verify accuracy of inference providers",
+    "url": "https://www.kimi.com/blog/kimi-vendor-verifier",
+    "score": 152,
+    "by": "Alifatisk",
+    "descendants": 15
+  },
+  {
+    "id": 47843194,
+    "title": "How to Make a Fast Dynamic Language Interpreter",
+    "url": "https://zef-lang.dev/implementation",
+    "score": 5,
+    "by": "pizlonator",
+    "descendants": 0
+  },
+  {
+    "id": 47812749,
+    "title": "Ternary Bonsai: Top Intelligence at 1.58 Bits",
+    "url": "https://prismml.com/news/ternary-bonsai",
+    "score": 23,
+    "by": "nnx",
+    "descendants": 5
+  },
+  {
+    "id": 47833558,
+    "title": "ggsql: A Grammar of Graphics for SQL",
+    "url": "https://opensource.posit.co/blog/2026-04-20_ggsql_alpha_release/",
+    "score": 343,
+    "by": "thomasp85",
+    "descendants": 71
+  },
+  {
+    "id": 47840980,
+    "title": "OpenAI ad partner now selling ChatGPT ad placements based on “prompt relevance”",
+    "url": "https://www.adweek.com/media/exclusive-leaked-deck-reveals-stackadapts-playbook-for-chatgpt-ads/",
+    "score": 150,
+    "by": "jlark77777",
+    "descendants": 69
+  },
+  {
+    "id": 47836784,
+    "title": "Quantum Computers Are Not a Threat to 128-Bit Symmetric Keys",
+    "url": "https://words.filippo.io/128-bits/",
+    "score": 120,
+    "by": "hasheddan",
+    "descendants": 53
+  }
+]

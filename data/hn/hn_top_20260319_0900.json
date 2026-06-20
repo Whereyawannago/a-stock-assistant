@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47433058,
+    "title": "Austin’s surge of new housing construction drove down rents",
+    "url": "https://www.pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents",
+    "score": 103,
+    "by": "matthest",
+    "descendants": 75
+  },
+  {
+    "id": 47431237,
+    "title": "Warranty Void If Regenerated",
+    "url": "https://nearzero.software/p/warranty-void-if-regenerated",
+    "score": 177,
+    "by": "Stwerner",
+    "descendants": 94
+  },
+  {
+    "id": 47388658,
+    "title": "Nvidia greenboost: transparently extend GPU VRAM using system RAM/NVMe",
+    "url": "https://gitlab.com/IsolatedOctopi/nvidia_greenboost",
+    "score": 121,
+    "by": "mmastrac",
+    "descendants": 25
+  },
+  {
+    "id": 47431671,
+    "title": "Show HN: Duplicate 3 layers in a 24B LLM, logical deduction .22→.76. No training",
+    "url": "https://github.com/alainnothere/llm-circuit-finder",
+    "score": 26,
+    "by": "xlayn",
+    "descendants": 1
+  },
+  {
+    "id": 47386703,
+    "title": "OpenRocket",
+    "url": "https://openrocket.info/",
+    "score": 385,
+    "by": "zeristor",
+    "descendants": 82
+  },
+  {
+    "id": 47423647,
+    "title": "Rob Pike’s Rules of Programming (1989)",
+    "url": "https://www.cs.unc.edu/~stotts/COMP590-059-f24/robsrules.html",
+    "score": 832,
+    "by": "vismit2000",
+    "descendants": 406
+  },
+  {
+    "id": 47422759,
+    "title": "Wander – A tiny, decentralised tool to explore the small web",
+    "url": "https://susam.net/wander/",
+    "score": 189,
+    "by": "susam",
+    "descendants": 52
+  },
+  {
+    "id": 47401489,
+    "title": "The math that explains why bell curves are everywhere",
+    "url": "https://www.quantamagazine.org/the-math-that-explains-why-bell-curves-are-everywhere-20260316/",
+    "score": 45,
+    "by": "ibobev",
+    "descendants": 12
+  },
+  {
+    "id": 47427027,
+    "title": "Nvidia NemoClaw",
+    "url": "https://github.com/NVIDIA/NemoClaw",
+    "score": 231,
+    "by": "hmokiguess",
+    "descendants": 181
+  },
+  {
+    "id": 47431930,
+    "title": "What’s on HTTP?",
+    "url": "https://whatsonhttp.com/",
+    "score": 23,
+    "by": "elixx",
+    "descendants": 5
+  }
+]

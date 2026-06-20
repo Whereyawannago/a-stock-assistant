@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47311815,
+    "title": "Building a Procedural Hex Map with Wave Function Collapse",
+    "url": "https://felixturner.github.io/hex-map-wfc/article/",
+    "score": 373,
+    "by": "imadr",
+    "descendants": 52
+  },
+  {
+    "id": 47317739,
+    "title": "It looks like the “JVG algorithm” only wins on tiny numbers",
+    "url": "https://scottaaronson.blog/?p=9615",
+    "score": 6,
+    "by": "jhalderm",
+    "descendants": 0
+  },
+  {
+    "id": 47311484,
+    "title": "JSLinux Now Supports x86_64",
+    "url": "https://bellard.org/jslinux/",
+    "score": 232,
+    "by": "TechTechTech",
+    "descendants": 68
+  },
+  {
+    "id": 47317616,
+    "title": "Two Years of Emacs Solo: 35 Modules, Zero External Packages, and a Full Refactor",
+    "url": "https://www.rahuljuliato.com/posts/emacs-solo-two-years",
+    "score": 7,
+    "by": "celadevra_",
+    "descendants": 0
+  },
+  {
+    "id": 47280654,
+    "title": "Show HN: Remotely use my guitar tuner",
+    "url": "https://realtuner.online/",
+    "score": 40,
+    "by": "smith-kyle",
+    "descendants": 8
+  },
+  {
+    "id": 47310160,
+    "title": "Is legal the same as legitimate: AI reimplementation and the erosion of copyleft",
+    "url": "https://writings.hongminhee.org/2026/03/legal-vs-legitimate/",
+    "score": 324,
+    "by": "dahlia",
+    "descendants": 362
+  },
+  {
+    "id": 47311669,
+    "title": "DARPA’s new X-76",
+    "url": "https://www.darpa.mil/news/2026/darpa-new-x-76-speed-of-jet-freedom-of-helicopter",
+    "score": 147,
+    "by": "newer_vienna",
+    "descendants": 146
+  },
+  {
+    "id": 47315079,
+    "title": "The first airplane fatality",
+    "url": "https://www.amusingplanet.com/2026/03/thomas-selfridge-first-airplane-fatality.html",
+    "score": 49,
+    "by": "Hooke",
+    "descendants": 11
+  },
+  {
+    "id": 47312728,
+    "title": "Show HN: The Mog Programming Language",
+    "url": "https://moglang.org",
+    "score": 112,
+    "by": "belisarius222",
+    "descendants": 55
+  },
+  {
+    "id": 47311657,
+    "title": "Launch HN: Terminal Use (YC W26) – Vercel for filesystem-based agents",
+    "url": "",
+    "score": 80,
+    "by": "filipbalucha",
+    "descendants": 54
+  }
+]

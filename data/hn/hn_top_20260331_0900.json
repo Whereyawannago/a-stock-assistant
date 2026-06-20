@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47577761,
+    "title": "Fedware: Government apps that spy harder than the apps they ban",
+    "url": "https://www.sambent.com/the-white-house-app-has-huawei-spyware-and-an-ice-tip-line/",
+    "score": 384,
+    "by": "speckx",
+    "descendants": 119
+  },
+  {
+    "id": 47580297,
+    "title": "Android Developer Verification",
+    "url": "https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html",
+    "score": 115,
+    "by": "ingve",
+    "descendants": 85
+  },
+  {
+    "id": 47573519,
+    "title": "Do your own writing",
+    "url": "https://alexhwoods.com/dont-let-ai-write-for-you/",
+    "score": 336,
+    "by": "karimf",
+    "descendants": 102
+  },
+  {
+    "id": 47578572,
+    "title": "Turning a MacBook into a touchscreen with $1 of hardware (2018)",
+    "url": "https://anishathalye.com/macbook-touchscreen/",
+    "score": 182,
+    "by": "HughParry",
+    "descendants": 82
+  },
+  {
+    "id": 47579229,
+    "title": "Learn Claude Code by doing, not reading",
+    "url": "https://claude.nagdy.me/",
+    "score": 130,
+    "by": "taubek",
+    "descendants": 76
+  },
+  {
+    "id": 47574034,
+    "title": "How to turn anything into a router",
+    "url": "https://nbailey.ca/post/router/",
+    "score": 574,
+    "by": "yabones",
+    "descendants": 207
+  },
+  {
+    "id": 47547843,
+    "title": "Agents of Chaos",
+    "url": "https://agentsofchaos.baulab.info/report.html",
+    "score": 63,
+    "by": "luu",
+    "descendants": 5
+  },
+  {
+    "id": 47573887,
+    "title": "Bird brains (2023)",
+    "url": "https://www.dhanishsemar.com/writing/bird-brains",
+    "score": 289,
+    "by": "DiffTheEnder",
+    "descendants": 182
+  },
+  {
+    "id": 47549824,
+    "title": "Cherri – programming language that compiles to an Apple Shortuct",
+    "url": "https://github.com/electrikmilk/cherri",
+    "score": 245,
+    "by": "mihau",
+    "descendants": 47
+  },
+  {
+    "id": 47548164,
+    "title": "Researchers find 3,500-year-old loom that reveals textile revolution",
+    "url": "https://web.ua.es/en/actualidad-universitaria/2026/marzo2026/23-31/ua-researchers-find-3-500-year-old-loom-that-reveals-key-aspects-of-textile-revolution-in-the-bronze-age.html",
+    "score": 66,
+    "by": "geox",
+    "descendants": 5
+  }
+]

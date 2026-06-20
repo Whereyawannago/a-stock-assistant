@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47769089,
+    "title": "Cybersecurity looks like proof of work now",
+    "url": "https://www.dbreunig.com/2026/04/14/cybersecurity-is-proof-of-work-now.html",
+    "score": 212,
+    "by": "dbreunig",
+    "descendants": 84
+  },
+  {
+    "id": 47786164,
+    "title": "I made a terminal pager",
+    "url": "https://theleo.zone/posts/pager/",
+    "score": 49,
+    "by": "speckx",
+    "descendants": 7
+  },
+  {
+    "id": 47786791,
+    "title": "YouTube now lets you turn off Shorts",
+    "url": "https://www.theverge.com/streaming/912898/youtube-shorts-feed-limit-zero-minutes",
+    "score": 99,
+    "by": "pentagrama",
+    "descendants": 38
+  },
+  {
+    "id": 47785948,
+    "title": "Ohio prison inmates 'built computers and hid them in ceiling (2017)",
+    "url": "https://www.bbc.com/news/technology-39576394",
+    "score": 48,
+    "by": "harambae",
+    "descendants": 27
+  },
+  {
+    "id": 47782570,
+    "title": "Google broke its promise to me – now ICE has my data",
+    "url": "https://www.eff.org/deeplinks/2026/04/google-broke-its-promise-me-now-ice-has-my-data",
+    "score": 1065,
+    "by": "Brajeshwar",
+    "descendants": 463
+  },
+  {
+    "id": 47784244,
+    "title": "PiCore - Raspberry Pi Port of Tiny Core Linux",
+    "url": "http://tinycorelinux.net/5.x/armv6/releases/README",
+    "score": 76,
+    "by": "gregsadetsky",
+    "descendants": 5
+  },
+  {
+    "id": 47780456,
+    "title": "Cal.com is going closed source",
+    "url": "https://cal.com/blog/cal-com-goes-closed-source-why",
+    "score": 196,
+    "by": "Benjamin_Dobell",
+    "descendants": 151
+  },
+  {
+    "id": 47778475,
+    "title": "God sleeps in the minerals",
+    "url": "https://wchambliss.wordpress.com/2026/03/03/god-sleeps-in-the-minerals/",
+    "score": 444,
+    "by": "speckx",
+    "descendants": 95
+  },
+  {
+    "id": 47777897,
+    "title": "Retrofitting JIT Compilers into C Interpreters",
+    "url": "https://tratt.net/laurie/blog/2026/retrofitting_jit_compilers_into_c_interpreters.html",
+    "score": 31,
+    "by": "ltratt",
+    "descendants": 8
+  },
+  {
+    "id": 47783713,
+    "title": "Live Nation illegally monopolized ticketing market, jury finds",
+    "url": "https://www.bloomberg.com/news/articles/2026-04-15/live-nation-illegally-monopolized-ticketing-market-jury-finds",
+    "score": 375,
+    "by": "Alex_Bond",
+    "descendants": 113
+  }
+]

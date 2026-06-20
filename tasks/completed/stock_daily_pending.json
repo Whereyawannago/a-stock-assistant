@@ -1,0 +1,8 @@
+{
+  "type": "stock_daily_push",
+  "created": "2026-05-14T09:00:10.054931",
+  "message": "📈 每日选股推送\n\n⚠️ 今日数据获取失败，请稍后重试\n\n可能原因：\n• 网络问题\n• 数据源临时维护\n• 非交易时间\n\n建议稍后查看行情软件获取最新数据。",
+  "status": "sent",
+  "target": "user:ou_efdd3e7debbcc2b63b75f24ca4902998",
+  "sent_at": "2026-05-14T09:00:58.822595"
+}

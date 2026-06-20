@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47755629,
+    "title": "Someone bought 30 WordPress plugins and planted a backdoor in all of them",
+    "url": "https://anchor.host/someone-bought-30-wordpress-plugins-and-planted-a-backdoor-in-all-of-them/",
+    "score": 654,
+    "by": "speckx",
+    "descendants": 180
+  },
+  {
+    "id": 47759709,
+    "title": "Lean proved this program correct; then I found a bug",
+    "url": "https://kirancodes.me/posts/log-who-watches-the-watchers.html",
+    "score": 34,
+    "by": "bumbledraven",
+    "descendants": 1
+  },
+  {
+    "id": 47757495,
+    "title": "GitHub Stacked PRs",
+    "url": "https://github.github.com/gh-stack/",
+    "score": 389,
+    "by": "ezekg",
+    "descendants": 235
+  },
+  {
+    "id": 47759341,
+    "title": "WiiFin – Jellyfin Client for Nintendo Wii",
+    "url": "https://github.com/fabienmillet/WiiFin",
+    "score": 17,
+    "by": "throwawayk7h",
+    "descendants": 0
+  },
+  {
+    "id": 47753472,
+    "title": "Nothing Ever Happens: Polymarket bot that always buys No on non-sports markets",
+    "url": "https://github.com/sterlingcrispin/nothing-ever-happens",
+    "score": 351,
+    "by": "m-hodges",
+    "descendants": 168
+  },
+  {
+    "id": 47756321,
+    "title": "How to make Firefox builds 17% faster",
+    "url": "https://blog.farre.se/posts/2026/04/10/caching-webidl-codegen/",
+    "score": 130,
+    "by": "mbitsnbites",
+    "descendants": 16
+  },
+  {
+    "id": 47756772,
+    "title": "(AMD) Build AI Agents That Run Locally",
+    "url": "https://amd-gaia.ai/docs",
+    "score": 92,
+    "by": "galaxyLogic",
+    "descendants": 19
+  },
+  {
+    "id": 47729694,
+    "title": "An Introduction to Obsidian",
+    "url": "https://bryanhogan.com/blog/obsidian-introduction",
+    "score": 136,
+    "by": "bryanhogan",
+    "descendants": 90
+  },
+  {
+    "id": 47728823,
+    "title": "What We Learned Building a Rust Runtime for TypeScript",
+    "url": "https://encore.dev/blog/rust-runtime",
+    "score": 38,
+    "by": "vinhnx",
+    "descendants": 8
+  },
+  {
+    "id": 47750872,
+    "title": "Servo is now available on crates.io",
+    "url": "https://servo.org/blog/2026/04/13/servo-0.1.0-release/",
+    "score": 414,
+    "by": "ffin",
+    "descendants": 137
+  }
+]

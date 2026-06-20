@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47509571,
+    "title": "I wanted to build vertical SaaS for pest control, so I took a technician job",
+    "url": "https://www.onhand.pro/p/i-wanted-to-build-vertical-saas-for-pest-control-i-took-a-technician-job-instead",
+    "score": 171,
+    "by": "tezclarke",
+    "descendants": 69
+  },
+  {
+    "id": 47508246,
+    "title": "Goodbye to Sora",
+    "url": "https://twitter.com/soraofficialapp/status/2036532795984715896",
+    "score": 294,
+    "by": "mikeocool",
+    "descendants": 224
+  },
+  {
+    "id": 47506713,
+    "title": "Show HN: I took back Video.js after 16 years and we rewrote it to be 88% smaller",
+    "url": "https://videojs.org/blog/videojs-v10-beta-hello-world-again",
+    "score": 181,
+    "by": "Heff",
+    "descendants": 21
+  },
+  {
+    "id": 47504112,
+    "title": "Apple Business",
+    "url": "https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/",
+    "score": 503,
+    "by": "soheilpro",
+    "descendants": 313
+  },
+  {
+    "id": 47511589,
+    "title": "Flighty Airports",
+    "url": "https://flighty.com/airports",
+    "score": 16,
+    "by": "skogstokig",
+    "descendants": 5
+  },
+  {
+    "id": 47506251,
+    "title": "Arm AGI CPU",
+    "url": "https://newsroom.arm.com/blog/introducing-arm-agi-cpu",
+    "score": 269,
+    "by": "RealityVoid",
+    "descendants": 206
+  },
+  {
+    "id": 47501426,
+    "title": "Tell HN: Litellm 1.82.7 and 1.82.8 on PyPI are compromised",
+    "url": "https://github.com/BerriAI/litellm/issues/24512",
+    "score": 468,
+    "by": "dot_treo",
+    "descendants": 368
+  },
+  {
+    "id": 47461766,
+    "title": "What happened to GEM?",
+    "url": "https://dfarq.homeip.net/whatever-happened-to-gem/",
+    "score": 37,
+    "by": "naves",
+    "descendants": 7
+  },
+  {
+    "id": 47507150,
+    "title": "Wine 11 rewrites how Linux runs Windows games at kernel with massive speed gains",
+    "url": "https://www.xda-developers.com/wine-11-rewrites-linux-runs-windows-games-speed-gains/",
+    "score": 642,
+    "by": "felineflock",
+    "descendants": 224
+  },
+  {
+    "id": 47505144,
+    "title": "Show HN: Email.md – Markdown to responsive, email-safe HTML",
+    "url": "https://www.emailmd.dev/",
+    "score": 201,
+    "by": "dancablam",
+    "descendants": 48
+  }
+]

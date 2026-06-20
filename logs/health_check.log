@@ -1,0 +1,31 @@
+2026-05-11 22:48:46,856 - HealthCheck - INFO - ============================================================
+2026-05-11 22:48:46,856 - HealthCheck - INFO - 选股助手健康检查 - 开始
+2026-05-11 22:48:46,856 - HealthCheck - INFO - ============================================================
+2026-05-11 22:48:46,904 - HealthCheck - INFO - ✅ agent-browser 可用：agent-browser 0.15.1 (/usr/local/bin/agent-browser)
+2026-05-11 22:48:46,905 - HealthCheck - ERROR - ❌ 数据严重缺失：过去 3 天无数据
+2026-05-11 22:48:46,905 - HealthCheck - INFO - ✅ 依赖文件存在：/root/.openclaw/workspace/projects/a-stock-assistant/requirements.txt
+2026-05-11 22:48:46,905 - HealthCheck - INFO - ✅ 主程序存在：/root/.openclaw/workspace/projects/a-stock-assistant/main.py
+2026-05-11 22:48:46,908 - HealthCheck - INFO - ✅ crontab 配置存在
+2026-05-11 22:48:46,909 - HealthCheck - INFO -   📅 0 16 * * 1-5 cd /root/.openclaw/workspace/projects/a-stock-assistant && bash scripts/daily_push_1600.sh
+2026-05-11 22:48:46,909 - HealthCheck - INFO -   📅 30 15 * * 1-5 cd /root/.openclaw/workspace/projects/a-stock-assistant && python3 main.py
+2026-05-11 22:48:46,909 - HealthCheck - INFO -   📅 0 8 * * 1-5 cd /root/.openclaw/workspace/projects/a-stock-assistant && python3 scripts/health_check.py
+2026-05-11 22:48:46,909 - HealthCheck - INFO -   📅 0 9 * * 1-5 cd /root/.openclaw/workspace && python3 skills/akshare-stock/scripts/lhb_daily_push.py
+2026-05-11 22:48:46,909 - HealthCheck - INFO - 📊 健康报告已保存：/root/.openclaw/workspace/projects/a-stock-assistant/logs/health_report_20260511.json
+2026-05-11 22:48:46,909 - HealthCheck - INFO - ✅ 告警已写入：/root/.openclaw/workspace/projects/a-stock-assistant/tasks/health_alert_pending.json
+2026-05-11 22:48:46,909 - HealthCheck - INFO - ============================================================
+2026-05-11 22:48:46,909 - HealthCheck - ERROR - ❌ 健康检查失败 - 请检查告警信息
+2026-05-11 22:48:46,910 - HealthCheck - INFO - ============================================================
+2026-05-13 01:55:47,011 - HealthCheck - INFO - ============================================================
+2026-05-13 01:55:47,012 - HealthCheck - INFO - 选股助手健康检查 - 开始
+2026-05-13 01:55:47,012 - HealthCheck - INFO - ============================================================
+2026-05-13 01:55:47,055 - HealthCheck - INFO - ✅ agent-browser 可用：agent-browser 0.15.1 (/usr/local/bin/agent-browser)
+2026-05-13 01:55:47,056 - HealthCheck - ERROR - ❌ 数据严重缺失：过去 3 天无数据
+2026-05-13 01:55:47,057 - HealthCheck - INFO - ✅ 依赖文件存在：/root/.openclaw/workspace/projects/a-stock-assistant/requirements.txt
+2026-05-13 01:55:47,057 - HealthCheck - INFO - ✅ 主程序存在：/root/.openclaw/workspace/projects/a-stock-assistant/main.py
+2026-05-13 01:55:47,059 - HealthCheck - INFO - ✅ crontab 配置存在
+2026-05-13 01:55:47,059 - HealthCheck - INFO -   📅 0 9 * * 1-5 cd /root/.openclaw/workspace && python3 skills/akshare-stock/scripts/lhb_daily_push.py
+2026-05-13 01:55:47,060 - HealthCheck - INFO - 📊 健康报告已保存：/root/.openclaw/workspace/projects/a-stock-assistant/logs/health_report_20260513.json
+2026-05-13 01:55:47,060 - HealthCheck - INFO - ✅ 告警已写入：/root/.openclaw/workspace/projects/a-stock-assistant/tasks/health_alert_pending.json
+2026-05-13 01:55:47,060 - HealthCheck - INFO - ============================================================
+2026-05-13 01:55:47,060 - HealthCheck - ERROR - ❌ 健康检查失败 - 请检查告警信息
+2026-05-13 01:55:47,060 - HealthCheck - INFO - ============================================================

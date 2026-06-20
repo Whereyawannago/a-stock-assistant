@@ -1,0 +1,82 @@
+[
+  {
+    "id": 47710907,
+    "title": "Many African families spend fortunes burying their dead",
+    "url": "https://davidoks.blog/p/how-funerals-keep-africa-poor",
+    "score": 102,
+    "by": "powera",
+    "descendants": 72
+  },
+  {
+    "id": 47708818,
+    "title": "Native Instant Space Switching on macOS",
+    "url": "https://arhan.sh/blog/native-instant-space-switching-on-macos/",
+    "score": 290,
+    "by": "PaulHoule",
+    "descendants": 139
+  },
+  {
+    "id": 47704804,
+    "title": "How NASA Built Artemis II’s Fault-Tolerant Computer",
+    "url": "https://cacm.acm.org/news/how-nasa-built-artemis-iis-fault-tolerant-computer/",
+    "score": 44,
+    "by": "speckx",
+    "descendants": 6
+  },
+  {
+    "id": 47709158,
+    "title": "Charcuterie – Visual similarity Unicode explorer",
+    "url": "https://charcuterie.elastiq.ch/",
+    "score": 109,
+    "by": "rickcarlino",
+    "descendants": 18
+  },
+  {
+    "id": 47708041,
+    "title": "PicoZ80 – Drop-In Z80 Replacement",
+    "url": "https://eaw.app/picoz80/",
+    "score": 136,
+    "by": "rickcarlino",
+    "descendants": 21
+  },
+  {
+    "id": 47709130,
+    "title": "Reverse engineering Gemini's SynthID detection",
+    "url": "https://github.com/aloshdenny/reverse-SynthID",
+    "score": 99,
+    "by": "_tk_",
+    "descendants": 42
+  },
+  {
+    "id": 47670188,
+    "title": "Robots Eat Cars",
+    "url": "https://telemetry.endeff.com/p/robots-eat-cars",
+    "score": 35,
+    "by": "JMill",
+    "descendants": 16
+  },
+  {
+    "id": 47707632,
+    "title": "Instant 1.0, a backend for AI-coded apps",
+    "url": "https://www.instantdb.com/essays/architecture",
+    "score": 75,
+    "by": "stopachka",
+    "descendants": 38
+  },
+  {
+    "id": 47660911,
+    "title": "Will I ever own a zettaflop?",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/01/26/own-a-zettaflop.html",
+    "score": 23,
+    "by": "surprisetalk",
+    "descendants": 10
+  },
+  {
+    "id": 47710007,
+    "title": "Moving from WordPress to Jekyll (and static site generators in general)",
+    "url": "https://www.demandsphere.com/blog/rebuilding-demandsphere-with-jekyll-and-claude-code/",
+    "score": 32,
+    "by": "rgrieselhuber",
+    "descendants": 12
+  }
+]
