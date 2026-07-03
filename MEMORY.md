@@ -64,6 +64,7 @@ _Last updated: 2026-05-16_
 
 ### 工具选择
 - **浏览器自动化:** 优先使用 agent-browser CLI（Rust 无头浏览器），而非 browser 工具（依赖 Chrome 扩展）
+- **形态C-webhook静默失败:** 脚本生成 pending 并归档至 completed/ 但飞书 webhook 推送失败，文件物理位置变化但 status 字段未更新（2026-07-02 + 2026-07-03 连续两天触发）。识别方式：completed/ 目录下文件 status 字段仍为 "pending" 而非 "sent"。修复方向：lhb_daily_push.py 推送成功后必须同步更新 status="sent" + sent_at + sent_message_id，并写入同一文件（heartbeat 才能可靠判断）。
 
 ---
 
@@ -129,13 +130,17 @@ _Last updated: 2026-05-16_
 | 2026-06-08 | 第三十一次维护 | 例行维护（到期）；TrendRadar 早/晚推送均正常（06-07 09:02 & 20:02 CST）；Java cron 正常运行（上次 06-05，周末后正常恢复）；无 pending 任务；下次维护 06-11 |
 | 2026-06-14 | 第三十三次维护 | 例行维护（到期）；TrendRadar 06-13 早+晚均已推送；无 pending 任务；Java cron 正常；scene_blocks 已更新（AI系统维护 06-14 新增触发器反噬描述）；**下次维护 06-17** |
 | 2026-06-20 | 第三十五次维护 | 例行维护（overdue）；TrendRadar 06-18早+晚/06-19早+晚均正常推送；LHB日报 06-19 正常完成（首次连续无积压）；**Java cron 第5次失踪**（crontab无条目，用户要求根除但重建机制未找到）；无 pending 任务；下次维护 06-23 |
-| 2026-06-20晚 | 第三十六次维护 | 例行维护（06-23到期，提前执行）；TrendRadar 06-20 早+晚均已推送；Java cron 仍失踪（crontab无条目）；scene_blocks AI系统维护已更新至06-17；无 pending 任务；下次维护 06-23 |
+| 2026-06-23 | 第三十七次维护 | 例行维护（到期）；lhb_daily 06-22 完成（109只）；无 pending 任务；**crontab 大幅精简**：仅保留 lhb_daily（9:00 UTC 工作日）和 trendradar（9:00/20:00 UTC），Java cron 和 stock_daily 已从 crontab 消失（上次运行为 2026-06-12）；下次维护 06-26 |
+| 2026-06-26 | 第三十八次维护 | 例行维护（到期）；06-24~06-25 期间：lhb_daily 连续 2 天正常完成（06-24: 49只, 06-25: 88只）；TrendRadar 早+晚均正常推送；无 pending 任务；trendradar cleanup 脚本存在路径 bug（BASE_DIR 解析到 scripts/ 而非父目录），影响小（仅 2.5MB 累积）；下次维护 06-29 |
+| 2026-07-02 | 第三十九次维护 | 例行维护（overdue 3天）；07-02 23:51 UTC heartbeat 触发；tasks/ 无 pending；lhb_daily 07-01 已补发归档（messageId `om_x100b6b6f9a430ca8b10105300135ddf`，07-02 01:22 UTC heartbeat 兜底）；TrendRadar 早+晚 cron 正常（07-02 数据库已生成）；crontab 维持精简（仅 lhb_daily + trendradar）；TrendRadar push_log.json 最后记录 06-19（早间推送日志追踪可能已迁移）；下次维护 07-05 |
+| 2026-07-03 | 第四十次维护 | 例行维护（overdue 1天）；07-03 20:21 UTC heartbeat 触发；**lhb_daily 07-02 数据滞留**（159只）已在 completed/ 但 status="pending"——**形态C（webhook静默失败）再次发生**，messageId `om_x100b6bb5ebb390a0b3e4a3fe6cd8587` 补发成功；本次发现：cron 移动到 completed/ 后未更新 status 字段，导致即使物理归档也无法识别，需在 lhb_daily_push.py 退出前确保 status 更新；TrendRadar 07-03 早+晚正常推送（push_log 09:02/20:02 CST）；下次维护 07-06 |
 
 ---
 
 ## ⚠️ 待处理故障 #fault
 
-- **Java学习提醒僵尸任务（未解决）**：用户多次手动删除但任务反复自动出现，自动重建机制已失控，用户要求切断重建源头。2026-06-09 确认失控，2026-06-11 再次记录为顽疾。根因定位中——需找到 LightClawBot cron 的自动重建脚本并永久禁用。
+- **Java学习提醒僵尸任务**：crontab 中已无 Java cron 条目（截至 2026-06-23 检查）。但根因（LightClawBot cron 自动重建机制）仍未定位和永久禁用。任务消失原因不明（用户手动删除？其他清理？），需在下次与用户对话时确认。
+- **股票每日推送（stock_daily）**：crontab 中已无 stock_daily 条目（截至 2026-06-23 检查）。上次运行记录为 2026-06-12（连接失败）。当前 crontab 仅保留 lhb_daily 和 trendradar 两个定时任务。需确认是否为用户手动清理。
 
 - _暂无_
 
