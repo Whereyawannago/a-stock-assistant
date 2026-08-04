@@ -1,0 +1,15 @@
+{
+  "type": "lhb_daily_push",
+  "created": "2026-08-04T09:00:05.190247",
+  "sent_at": "2026-08-04T01:24:31Z",
+  "sent_message_id": "om_x100b6827b81d393cb3c808a8dfe412a",
+  "status": "sent",
+  "target": "user:ou_efdd3e7debbcc2b63b75f24ca4902998",
+  "data_date": "2026-08-03",
+  "stock_count": 52,
+  "failure_mode": "C_webhook_silent",
+  "retry_reason": "heartbeat_supplement_2026-08-04_cron_rebuild",
+  "cron_trigger_expected": "2026-08-04T09:00:00 CST (cron 生成 pending 成功但 webhook 静默失败)",
+  "manual_rebuild_at": "2026-08-04T01:24:31 UTC (heartbeat 兜底)",
+  "message_preview": "📊 龙虎榜日报 - 2026-08-03\n✨ 共 52 只股票上榜\n..."
+}

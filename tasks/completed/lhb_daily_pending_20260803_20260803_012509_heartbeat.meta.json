@@ -1,0 +1,14 @@
+{
+  "type": "lhb_daily_push",
+  "created": "2026-08-03T09:00:05.838298",
+  "sent_at": "2026-08-03T01:25:09Z",
+  "sent_message_id": "om_x100b69ca91cbd4acb0443b22cf6356f",
+  "status": "sent",
+  "target": "user:ou_efdd3e7debbcc2b63b75f24ca4902998",
+  "data_date": "2026-07-31",
+  "stock_count": 72,
+  "failure_mode": "C_webhook_silent",
+  "retry_reason": "heartbeat_supplement_2026-08-03_cron_rebuild",
+  "cron_trigger": "2026-08-03T09:00:05 CST",
+  "message_preview": "📊 龙虎榜日报 - 2026-07-31\n✨ 共 72 只股票上榜\n..."
+}
