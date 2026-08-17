@@ -1,0 +1,23 @@
+# Logs and large files
+logs/scheduled_messages.log
+
+# AkShare / 量化数据缓存
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local environment
+.env
+.env.local
+*.local
